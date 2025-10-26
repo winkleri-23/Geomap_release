@@ -1,0 +1,8 @@
+Vazeny zakazniku
+
+tento adresar obsahuje nahled stranek vytvorenych pomoci editoru
+stranek v klientske sekci. Prosime nenahravejte do tohoto adresare
+zadne soubory a zde ulozene soubory nemente ani nemazte. Pro upravu
+stranek pouzijte editor stranek v klientske sekci. Veskere zde
+provedene zmeny budou pri editaci stranek zahozeny.
+

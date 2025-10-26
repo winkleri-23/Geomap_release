@@ -1,0 +1,22 @@
+RewriteEngine on
+
+RewriteCond %{HTTP_HOST} ^domena.cz [NC]
+RewriteRule ^(.*)$ http://www.domena.cz/$1 [R=301,L]
+
+RewriteRule ^xsl(.*)$ /? [R=301,L]
+RewriteRule ^xsd(.*)$ /? [R=301,L]
+RewriteRule ^xml-modul(.*)$ /? [R=301,L]
+RewriteRule ^logs(.*)$ /? [R=301,L]
+RewriteRule ^inc(.*)$ /? [R=301,L]
+#RewriteRule ^admin(.*)$ /? [R=301,L]
+
+RewriteRule ^google-sitemap.xml$ scripts/google-sitemap.php [L]
+
+RewriteRule ^(css|js|soubory|xstandard|upload|images|data)/(.*)$ $1/$2 [QSA,L]
+RewriteRule ^robots.txt$ robots.txt [QSA,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule !\.(js|ico|gif|jpg|png|css)$ /index.php
+
+

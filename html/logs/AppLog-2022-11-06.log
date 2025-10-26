@@ -1,0 +1,94 @@
+[06. 11. 2022 0:31:17] (472 ms)  (cache)
+[06. 11. 2022 1:14:27] (270 ms) /wp-admin/css/
+[06. 11. 2022 1:14:43] (149 ms) /.well-known/
+[06. 11. 2022 1:14:57] (120 ms) /sites/default/files/
+[06. 11. 2022 1:15:13] (498 ms) /admin/controller/extension/extension/
+[06. 11. 2022 2:34:18] (529 ms) /pro-developery/ (cache)
+[06. 11. 2022 5:05:41] (461 ms)  (cache)
+[06. 11. 2022 6:45:40] (82 ms)  (cache)
+[06. 11. 2022 7:48:05] (482 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 8:03:27] (470 ms)  (cache)
+[06. 11. 2022 8:51:46] (72 ms)  (cache)
+[06. 11. 2022 9:23:09] (502 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 9:37:59] (99 ms) /apple-app-site-association/
+[06. 11. 2022 10:02:43] (108 ms) /.well-known/apple-app-site-association/
+[06. 11. 2022 10:37:53] (576 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 11:19:39] (505 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 11:50:30] (81 ms)  (cache)
+[06. 11. 2022 11:50:30] (18 ms)  (cache)
+[06. 11. 2022 12:01:06] (487 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 12:01:10] (227 ms) /kontakty/
+[06. 11. 2022 12:01:16] (194 ms) /pro-verejnost/
+[06. 11. 2022 12:06:02] (270 ms)  (cache)
+[06. 11. 2022 12:07:33] (278 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 12:24:09] (486 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 12:55:18] (55 ms)  (cache)
+[06. 11. 2022 12:57:17] (446 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 13:01:18] (208 ms) /kontakty/ (cache)
+[06. 11. 2022 13:02:23] (190 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 13:06:04] (29 ms)  (cache)
+[06. 11. 2022 13:08:16] (289 ms) /kontakty/ (cache)
+[06. 11. 2022 14:21:20] (117 ms) /server-status/
+[06. 11. 2022 14:21:20] (102 ms) /index.php~/
+[06. 11. 2022 14:21:20] (127 ms) /log/
+[06. 11. 2022 14:21:20] (123 ms) /docker-compose.yml/
+[06. 11. 2022 14:21:20] (142 ms) /.aws/credentials/
+[06. 11. 2022 14:21:20] (110 ms) /app_dev.php/
+[06. 11. 2022 14:21:20] (131 ms) /Dockerfile/
+[06. 11. 2022 14:21:20] (125 ms) /.build/phing/servers.properties/
+[06. 11. 2022 14:21:20] (142 ms) /.aws/config/
+[06. 11. 2022 14:21:20] (137 ms) /~root/
+[06. 11. 2022 14:21:20] (164 ms) /.git/config/
+[06. 11. 2022 14:21:20] (153 ms) /.env/
+[06. 11. 2022 14:21:20] (158 ms) /.env~/
+[06. 11. 2022 14:21:20] (172 ms) /.git/HEAD/
+[06. 11. 2022 14:48:27] (146 ms) /.env/
+[06. 11. 2022 14:48:37] (119 ms) /.env.example/
+[06. 11. 2022 14:48:45] (121 ms) /_profiler/phpinfo/
+[06. 11. 2022 14:48:48] (17 ms)  (cache)
+[06. 11. 2022 15:32:35] (80 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[06. 11. 2022 15:34:26] (20 ms)  (cache)
+[06. 11. 2022 15:39:15] (403 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 16:11:14] (100 ms) /sitemap/
+[06. 11. 2022 16:11:22] (105 ms) /sitemap.txt/
+[06. 11. 2022 16:11:28] (231 ms)  (cache)
+[06. 11. 2022 16:11:47] (30 ms)  (cache)
+[06. 11. 2022 16:11:48] (288 ms) /aktuality/
+[06. 11. 2022 16:11:55] (182 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[06. 11. 2022 16:12:02] (248 ms) /kontakty/ (cache)
+[06. 11. 2022 16:12:08] (299 ms) /pro-developery/ (cache)
+[06. 11. 2022 16:12:15] (271 ms) /pro-projektanty/ (cache)
+[06. 11. 2022 16:12:24] (243 ms) /pro-stavebni-firmy/ (cache)
+[06. 11. 2022 16:12:31] (353 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 16:33:30] (446 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 16:33:45] (286 ms) /kontakty/
+[06. 11. 2022 16:34:02] (222 ms) /pro-verejnost/
+[06. 11. 2022 16:45:37] (140 ms) /.env.example/
+[06. 11. 2022 16:45:49] (16 ms)  (cache)
+[06. 11. 2022 16:54:22] (433 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 16:54:51] (179 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 16:57:21] (280 ms) /kontakty/ (cache)
+[06. 11. 2022 16:57:37] (207 ms) /pro-verejnost/
+[06. 11. 2022 16:58:05] (131 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[06. 11. 2022 16:58:31] (208 ms) /pro-projektanty/
+[06. 11. 2022 16:58:48] (119 ms) /kontakty/
+[06. 11. 2022 17:08:30] (419 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 17:24:01] (426 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 17:32:15] (418 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 17:57:45] (170 ms) /wp-login.php/
+[06. 11. 2022 18:23:18] (574 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 18:31:05] (400 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 18:45:42] (102 ms)  (cache)
+[06. 11. 2022 18:45:43] (18 ms) /kontakty/ (cache)
+[06. 11. 2022 18:45:44] (12 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[06. 11. 2022 19:00:55] (472 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 19:02:16] (16 ms)  (cache)
+[06. 11. 2022 20:12:02] (527 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 20:12:02] (22 ms) /pro-verejnost/ (cache)
+[06. 11. 2022 20:12:02] (250 ms)  (cache)
+[06. 11. 2022 20:12:03] (20 ms)  (cache)
+[06. 11. 2022 20:45:18] (68 ms)  (cache)
+[06. 11. 2022 20:45:18] (16 ms)  (cache)
+[06. 11. 2022 21:25:11] (93 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[06. 11. 2022 22:12:57] (146 ms) /www.geomap.cz/.git/config/
+[06. 11. 2022 22:14:54] (142 ms) /www.geomap.cz/.git/config/

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul ico="fa-clipboard" jazykove_zavisle="1" publikovatelne="1" nazev="clanek" editovatelne="1" skupina_modulu="content" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+    <databaze>
+        <tabulka nazev="tab__clanek" alias="TCL"/>
+        <id_sloupec nazev="id_clanek"/>
+        <nazev_sloupec nazev="nazev_clanek"/>
+        <nazev_pro_uri_sloupec nazev="nazev_pro_uri_clanek"/>
+    </databaze>
+    <obecne_informace>
+        <popisek>modul-article-title</popisek> 
+        <napoveda>modul-article-help</napoveda>
+        <zaznamu_na_stranku>10</zaznamu_na_stranku>
+    </obecne_informace>
+    <hlavicka_seznam>
+        <hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/clanek/</hlavicka>
+    </hlavicka_seznam>
+    <nadrizena_informace_seznam>
+        <nadrizena_informace modul="stranka">TST.id_stranka IN (SELECT id_stranka FROM tab__clanek WHERE id_clanek = %id_zaznam%)</nadrizena_informace>
+    </nadrizena_informace_seznam>
+    <razeni_seznam>
+        <razeni smer_razeni="DESC" popisek="general-sort-date" nazev="datum_razeni"/>
+        <razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_clanek"/>
+        <razeni smer_razeni="ASC" popisek="general-id" nazev="id_clanek"/>
+    </razeni_seznam>
+    <predfiltr_seznam>
+        <predfiltr popisek="general-all" nazev="vsechny" rezim="admin">(  TCL.je_aktivni = 1)</predfiltr>
+        <predfiltr popisek="general-published" nazev="publikovane" rezim="admin">(TCL.je_aktivni = 1) AND (TCL.je_publikovano_clanek = 1) AND (NOW() BETWEEN IFNULL(TCL.datum_publikovani_zahajeni_clanek, NOW()) AND IFNULL(TCL.datum_publikovani_ukonceni_clanek,NOW()))</predfiltr>
+        <predfiltr popisek="general-article-prefilter-unpublished" nazev="nepublikovane" rezim="admin">TCL.je_publikovano_clanek =0  AND TCL.je_aktivni = 1</predfiltr>
+        <predfiltr popisek="general-article-prefilter-archive" nazev="archivni" rezim="admin">(TCL.je_aktivni = 1) AND (TCL.je_publikovano_clanek = 1) AND NOT(NOW() BETWEEN IFNULL(TCL.datum_publikovani_zahajeni_clanek, NOW()) AND IFNULL(TCL.datum_publikovani_ukonceni_clanek,NOW()))</predfiltr>
+        <predfiltr popisek="general-article-prefilter-news" nazev="novinka" rezim="admin">(TCL.je_aktivni = 1) AND (TCL.je_publikovano_clanek = 1) AND (NOW() BETWEEN IFNULL(TCL.datum_publikovani_zahajeni_clanek, NOW()) AND IFNULL(TCL.datum_publikovani_ukonceni_clanek,NOW())) AND (TCL.id_clanek IN (SELECT id_clanek FROM vaz__clanek__kategorie_clanek WHERE id_kategorie_clanek=2))</predfiltr>
+        <!--<predfiltr popisek="general-article-prefilter-published-discussion" nazev="publikovane-a-diskuze" rezim="admin">(TCL.je_publikovano_clanek = 1 AND TCL.je_diskuze_clanek = 1 AND TCL.je_aktivni = 1)</predfiltr>-->
+        <predfiltr popisek="general-all" nazev="vsechny" rezim="prezentace">(TCL.je_aktivni = 1) AND (TCL.je_publikovano_clanek = 1)</predfiltr>
+    </predfiltr_seznam>
+    <akce_seznam>
+        <akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+        <akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+        <akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="0"/>
+        <akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-delete" nazev="smazat" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+        <akce popisek="general-insert" nazev="vlozit" rezim="admin" globalni="0" zobrazeno="0"/>
+        <akce popisek="general-new-post" nazev="editace" rezim="admin" globalni="1" zobrazeno="1"/>
+    </akce_seznam>
+    <role_seznam>
+        <role rezim="admin" role="administrator"/>
+        <role rezim="admin" role="uzivatel"/>
+        <role rezim="prezentace"/>
+    </role_seznam>
+    <skupina_seznam>
+        <skupina nazev="obecne_informace" seznam="0">
+            <popisek>general-general-information</popisek>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_jazyk" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-language</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_jazyk"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy">
+                        <tabulka nazev="cis__jazyk" alias="CJA"/>
+                        <id_sloupec nazev="id_jazyk"/>
+                        <nazev_sloupec nazev="nazev_jazyk"/>
+                        <sql>
+                            SELECT
+                            id_jazyk,
+                            nazev_jazyk,
+                            je_aktivni,
+                            je_systemovy
+                            FROM cis__jazyk
+                            WHERE
+                            je_aktivni = 1
+                            AND je_pro_prezentaci_jazyk = 1
+                        </sql>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="1" filtrovatelne="1" povinne="1" nazev="nazev_clanek" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+                    <popisek>general-title</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="nazev_clanek"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="1" filtrovatelne="1" povinne="0" nazev="nazev_pro_uri_clanek" editovatelne="1" autofill_uri="1" skryte="0" datovy_typ="nazev_pro_uri" maxdelka="255">
+                    <popisek>general-title-for-uri</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="nazev_pro_uri_clanek"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="cesta_clanek" editovatelne="0" skryte="0" datovy_typ="kratky_text">
+                    <popisek>general-path</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cesta_clanek">(
+                            SELECT
+                            CONCAT(
+                            TST.cesta_stranka,
+                            CONCAT(TCL.nazev_pro_uri_clanek,'/')
+                            ) as cesta_clanek
+                            FROM
+                            tab__stranka TST
+                            WHERE
+                            TST.id_stranka = TCL.id_stranka
+                            AND TST.je_aktivni = 1
+                            )
+                        </nazev_sloupec>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="1" filtrovatelne="1" povinne="0" nazev="perex_clanek" editovatelne="1" skryte="0" datovy_typ="dlouhy_text" maxdelka="500">
+                    <popisek>general-perex</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="perex_clanek"/>
+                    </databaze>
+                </polozka>
+                <!--<polozka fulltext="1" filtrovatelne="1" povinne="0" nazev="zdroj_clanek" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+                    <popisek>general-source</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="zdroj_clanek"/>
+                    </databaze>
+                </polozka>-->
+                <polozka fulltext="0" filtrovatelne="0" povinne="1" nazev="datum_razeni" editovatelne="1" skryte="0" datovy_typ="datum">
+                    <popisek>general-sort-date</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_razeni"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_stranka" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-page</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_stranka"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="stranka">
+                        <tabulka nazev="tab__stranka" alias="TST"/>
+                        <id_sloupec nazev="id_stranka"/>
+                        <nazev_sloupec nazev="nazev_stranka"/>
+                        <sql>
+                            SELECT
+                            TST1.id_stranka,
+                            CONCAT(
+                            IFNULL(CONCAT(CJA.kod_jazyk,' / '),''),
+                            IFNULL(CONCAT(TST10.nazev_stranka,' / '),''),
+                            IFNULL(CONCAT(TST9.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST8.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST7.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST6.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST5.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST4.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST3.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST2.nazev_stranka,' / ') ,''),
+                            IFNULL(TST1.nazev_stranka,'')
+                            ) as nazev_stranka,
+                            TST1.nazev_pro_uri_stranka,
+                            TST1.je_aktivni,
+                            TST1.je_systemovy
+                            FROM
+                            tab__stranka TST1
+                            LEFT OUTER JOIN cis__jazyk CJA ON (CJA.id_jazyk = TST1.id_jazyk)
+                            LEFT OUTER JOIN tab__stranka TST2  ON (TST1.id_stranka_nadrizena = TST2.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST3  ON (TST2.id_stranka_nadrizena = TST3.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST4  ON (TST3.id_stranka_nadrizena = TST4.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST5  ON (TST4.id_stranka_nadrizena = TST5.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST6  ON (TST5.id_stranka_nadrizena = TST6.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST7  ON (TST6.id_stranka_nadrizena = TST7.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST8  ON (TST7.id_stranka_nadrizena = TST8.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST9  ON (TST8.id_stranka_nadrizena = TST9.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST10 ON (TST9.id_stranka_nadrizena = TST10.id_stranka)
+                            WHERE
+                            TST1.je_aktivni = 1
+                            AND (TST1.id_typ_stranka = 3 OR TST1.id_typ_stranka = 12)
+                            ORDER BY
+                            CJA.kod_jazyk,
+                            nazev_stranka
+                        </sql>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_soubor_obrazek" editovatelne="1" skryte="0" datovy_typ="soubor">
+                    <popisek>general-image</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_soubor_obrazek" alias="obrazek"/>
+                    </databaze>
+                    <velikost_obrazek_seznam>
+                        <velikost_obrazek popisek="general-image-clanek" nazev="general-image-clanek" sirka_nahled="300" sirka_zvetsena="1140"/>
+                    </velikost_obrazek_seznam>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="je_publikovano_clanek" editovatelne="1" skryte="0" datovy_typ="logicky_stav">
+                    <popisek>general-published</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="je_publikovano_clanek"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_publikovani_zahajeni_clanek" editovatelne="1" skryte="0" datovy_typ="datum">
+                    <popisek>general-publish-start</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_publikovani_zahajeni_clanek"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_publikovani_ukonceni_clanek" editovatelne="1" skryte="0" datovy_typ="datum">
+                    <popisek>general-publish-end</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_publikovani_ukonceni_clanek"/>
+                    </databaze>
+                </polozka>
+                <!--
+                <polozka nazev="je_diskuze_clanek" datovy_typ="logicky_stav" editovatelne="1" skryte="1" filtrovatelne="0" fulltext="0" povinne="0">
+                        <popisek>general-is-discussion</popisek>
+                        <databaze>
+                                <nazev_sloupec nazev="je_diskuze_clanek"/>
+                        </databaze>
+                </polozka>-->
+				
+				
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="obsah_clanek" seznam="0">
+            <popisek>general-article-content</popisek>
+            <polozka_seznam>
+                <polozka fulltext="1" filtrovatelne="1" povinne="0" nazev="obsah_clanek" editovatelne="1" skryte="0" datovy_typ="html">
+                    <popisek>general-content</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="obsah_clanek"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="stranka" seznam="1">
+            <popisek>general-next-page</popisek>
+            <databaze>
+                <tabulka nazev="vaz__stranka__clanek" alias="VSTCL"/>
+                <id_sloupec nazev="id_stranka_clanek"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_stranka" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-page</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_stranka"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="stranka">
+                        <tabulka nazev="tab__stranka" alias="TST"/>
+                        <id_sloupec nazev="id_stranka"/>
+                        <nazev_sloupec nazev="nazev_stranka"/>
+                        <sql>
+                            SELECT
+                            TST1.id_stranka,
+                            CONCAT(
+                            IFNULL(CONCAT(CJA.kod_jazyk,' / '),''),
+                            IFNULL(CONCAT(TST10.nazev_stranka,' / '),''),
+                            IFNULL(CONCAT(TST9.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST8.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST7.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST6.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST5.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST4.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST3.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST2.nazev_stranka,' / ') ,''),
+                            IFNULL(TST1.nazev_stranka,'')
+                            ) as nazev_stranka,
+                            TST1.nazev_pro_uri_stranka,
+                            TST1.je_aktivni,
+                            TST1.je_systemovy
+                            FROM
+                            tab__stranka TST1
+                            LEFT OUTER JOIN cis__jazyk CJA ON (CJA.id_jazyk = TST1.id_jazyk)
+                            LEFT OUTER JOIN tab__stranka TST2  ON (TST1.id_stranka_nadrizena = TST2.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST3  ON (TST2.id_stranka_nadrizena = TST3.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST4  ON (TST3.id_stranka_nadrizena = TST4.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST5  ON (TST4.id_stranka_nadrizena = TST5.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST6  ON (TST5.id_stranka_nadrizena = TST6.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST7  ON (TST6.id_stranka_nadrizena = TST7.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST8  ON (TST7.id_stranka_nadrizena = TST8.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST9  ON (TST8.id_stranka_nadrizena = TST9.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST10 ON (TST9.id_stranka_nadrizena = TST10.id_stranka)
+                            WHERE
+                            TST1.je_aktivni = 1
+                            AND (TST1.id_typ_stranka = 3 OR TST1.id_typ_stranka = 12)
+                            ORDER BY
+                            CJA.kod_jazyk,
+                            nazev_stranka
+                        </sql>
+                    </ciselnik>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="kategorie_clanek_seznam" seznam="1">
+            <popisek>general-article-category</popisek>
+            <databaze>
+                <tabulka nazev="vaz__clanek__kategorie_clanek" alias="VCLKACL"/>
+                <id_sloupec nazev="id_clanek_kategorie_clanek"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_kategorie_clanek" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-article-category</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_kategorie_clanek"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" preklad="1">
+                        <tabulka nazev="cis__kategorie_clanek" alias="CKACL"/>
+                        <id_sloupec nazev="id_kategorie_clanek"/>
+                        <nazev_sloupec nazev="nazev_kategorie_clanek"/>
+                    </ciselnik>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="obrazek" seznam="1">
+            <popisek>general-photogallery</popisek>
+            <databaze>
+                <tabulka nazev="vaz__clanek__soubor_obrazek" alias="VCLSOOB"/>
+                <id_sloupec nazev="id_clanek_soubor_obrazek"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_soubor_obrazek" editovatelne="1" skryte="0" datovy_typ="soubor">
+                    <popisek>general-image</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_soubor_obrazek" alias="obrazek"/>
+                    </databaze>
+                    <velikost_obrazek_seznam>
+                        <velikost_obrazek popisek="general-photogalery" nazev="general-photogalery-article" vyska_nahled="250" vyska_zvetsena="800"/>
+                        <!--
+                        <velikost_obrazek popisek="general-50" nazev="general-50" sirka_nahled="50" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-100" nazev="general-100" sirka_nahled="100" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-150" nazev="general-150" sirka_nahled="150" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-200" nazev="general-200" sirka_nahled="200" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-250" nazev="general-250" sirka_nahled="250" sirka_zvetsena="600"/>
+                        
+                        <velikost_obrazek popisek="general-350" nazev="general-350" sirka_nahled="350" sirka_zvetsena="600"/>
+                        <velikost_obrazek popisek="general-400" nazev="general-400" sirka_nahled="400" sirka_zvetsena="800"/>
+                        <velikost_obrazek popisek="general-600" nazev="general-600" sirka_nahled="600" sirka_zvetsena="800"/>
+                        <velikost_obrazek popisek="general-800" nazev="general-800" sirka_nahled="800" sirka_zvetsena="1200"/>
+                        <velikost_obrazek popisek="general-1000" nazev="general-1000" sirka_nahled="1000" sirka_zvetsena="1200"/>
+                        -->
+                    </velikost_obrazek_seznam>
+                </polozka>
+               
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="anotace_soubor_obrazek" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+                    <popisek>general-perex</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="anotace_soubor_obrazek"/>
+                    </databaze>
+                </polozka>
+               
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="soubory" seznam="1">
+            <popisek>general-files</popisek>
+            <databaze>
+                <tabulka nazev="vaz__clanek__soubor_dokument" alias="VCLSODO"/>
+                <id_sloupec nazev="id_clanek_soubor_dokument"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_soubor_dokument" editovatelne="1" skryte="0" datovy_typ="soubor">
+                    <popisek>general-file</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_soubor_dokument" alias="dokument"/>
+                    </databaze>
+                </polozka>
+               
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="anotace_soubor_dokument" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+                    <popisek>general-perex</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="anotace_soubor_dokument"/>
+                    </databaze>
+                </polozka>
+               
+            </polozka_seznam>
+        </skupina>	
+        
+        <skupina nazev="systemove_informace" seznam="0">
+            <popisek>general-system-information</popisek>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-user-insert</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="uzivatel">
+                        <tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+                        <id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+                        <nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+                    <popisek>general-insert-date</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_vlozeno"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-user-edit</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_uzivatel_zmena"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="uzivatel">
+                        <tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+                        <id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+                        <nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+                    <popisek>obecne-date-of-change</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_zmena"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="je_aktualne_publikovano" datovy_typ="cele_cislo" editovatelne="0" skryte="0" filtrovatelne="0" fulltext="0" povinne="0">
+                    <popisek>general-published-actual</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="je_aktualne_publikovano" alias="je_aktualne_publikovano">(SELECT (TCLA.je_aktivni = 1) AND (TCLA.je_publikovano_clanek = 1) AND (NOW() BETWEEN IFNULL(TCLA.datum_publikovani_zahajeni_clanek,NOW()) AND IFNULL(TCLA.datum_publikovani_ukonceni_clanek, NOW())) FROM tab__clanek TCLA WHERE TCLA.id_clanek = TCL.id_clanek)</nazev_sloupec>
+                    </databaze>
+                </polozka>
+                <polozka nazev="je_obsah" datovy_typ="cele_cislo" editovatelne="0" skryte="0" filtrovatelne="0" fulltext="0" povinne="0">
+                    <popisek>general-content</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="je_obsah" alias="je_obsah">(SELECT COUNT(VCSD.id_clanek) FROM vaz__clanek__soubor_dokument VCSD,vaz__clanek__soubor_obrazek VCSO WHERE VCSD.id_clanek = TCL.id_clanek OR VCSO.id_clanek=TCL.id_clanek)</nazev_sloupec>
+                    </databaze>
+                </polozka>
+                <polozka nazev="obsah_pocet_znaku" datovy_typ="cele_cislo" editovatelne="0" skryte="0" filtrovatelne="0" fulltext="0" povinne="0">
+                    <popisek>general-number-of</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="obsah_pocet_znaku" alias="obsah_pocet_znaku">(SELECT CHAR_LENGTH(TCLA.obsah_clanek) FROM tab__clanek TCLA WHERE TCLA.id_clanek = TCL.id_clanek)</nazev_sloupec>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+    </skupina_seznam>
+</modul>

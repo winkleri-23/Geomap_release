@@ -1,0 +1,112 @@
+[05. 11. 2021 0:34:20] (549 ms) /pro-developery/ (cache)
+[05. 11. 2021 1:02:48] (423 ms)  (cache)
+[05. 11. 2021 3:02:46] (66 ms)  (cache)
+[05. 11. 2021 4:39:22] (137 ms) /wp-login.php/
+[05. 11. 2021 4:41:18] (218 ms)  (cache)
+[05. 11. 2021 4:45:32] (108 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:40] (71 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 4:45:42] (79 ms) /eval-stdin.php/
+[05. 11. 2021 4:45:43] (76 ms) /eval-stdin/
+[05. 11. 2021 4:45:44] (70 ms) /joomla/libraries/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:46] (118 ms) /joomla/libraries/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 4:45:46] (102 ms) /wp-content/plugins/woocommerce-software-license-manager/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:47] (78 ms) /wp-content/plugins/woocommerce-software-license-manager/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 4:45:48] (72 ms) /vendor_/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:49] (78 ms) /vendor_/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 4:45:50] (73 ms) /app/laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:51] (131 ms) /app/laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 4:45:52] (107 ms) /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:53] (102 ms) /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 4:45:54] (80 ms) /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 4:45:56] (76 ms) /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:16:32] (476 ms) /kontakty/ (cache)
+[05. 11. 2021 5:20:10] (89 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:10] (74 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:20:12] (83 ms) /eval-stdin.php/
+[05. 11. 2021 5:20:13] (117 ms) /eval-stdin/
+[05. 11. 2021 5:20:14] (115 ms) /joomla/libraries/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:17] (112 ms) /joomla/libraries/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:20:18] (91 ms) /wp-content/plugins/woocommerce-software-license-manager/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:20] (90 ms) /wp-content/plugins/woocommerce-software-license-manager/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:20:21] (100 ms) /vendor_/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:22] (113 ms) /vendor_/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:20:23] (96 ms) /app/laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:26] (90 ms) /app/laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:20:27] (76 ms) /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:29] (136 ms) /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:20:31] (127 ms) /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[05. 11. 2021 5:20:32] (82 ms) /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin/
+[05. 11. 2021 5:28:26] (89 ms) /kontakty/ (cache)
+[05. 11. 2021 5:29:20] (17 ms)  (cache)
+[05. 11. 2021 5:35:53] (393 ms) /pro-developery/ (cache)
+[05. 11. 2021 6:11:47] (353 ms) /aktuality/prodavame-vyrazene-pristroje-totalni-stanice-trimble-5600-nivelacni-pristroj-ni-/ (cache)
+[05. 11. 2021 6:37:08] (240 ms) /wp-admin/css/
+[05. 11. 2021 6:37:42] (141 ms) /.well-known/
+[05. 11. 2021 6:38:10] (111 ms) /sites/default/files/
+[05. 11. 2021 6:38:11] (232 ms)  (cache)
+[05. 11. 2021 6:38:30] (408 ms) /admin/controller/extension/extension/
+[05. 11. 2021 6:38:52] (260 ms) /pro-stavebni-firmy/ (cache)
+[05. 11. 2021 6:40:59] (19 ms)  (cache)
+[05. 11. 2021 6:48:01] (373 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 7:11:47] (22 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 7:20:44] (425 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 7:35:20] (489 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 7:50:04] (115 ms)  (cache)
+[05. 11. 2021 7:56:06] (417 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 8:05:50] (463 ms)  (cache)
+[05. 11. 2021 9:25:06] (562 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 9:33:05] (424 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 9:56:49] (441 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 10:00:48] (555 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 10:01:22] (17 ms)  (cache)
+[05. 11. 2021 10:14:26] (60 ms)  (cache)
+[05. 11. 2021 10:51:01] (82 ms)  (cache)[05. 11. 2021 10:51:01] (18 ms)  (cache)
+
+[05. 11. 2021 11:36:35] (479 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 12:50:27] (444 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 13:06:02] (89 ms) /.env/
+[05. 11. 2021 13:10:19] (474 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 13:17:21] (482 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 13:33:19] (116 ms) /.env/
+[05. 11. 2021 13:40:51] (343 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 13:42:00] (136 ms) /aktuality/nova-stavba-v-centru-prahy/
+[05. 11. 2021 13:42:08] (126 ms) /pro-verejnost/
+[05. 11. 2021 14:17:17] (87 ms) /cgi-bin/mt/mt-atom.cgi/
+[05. 11. 2021 14:40:54] (447 ms)  (cache)
+[05. 11. 2021 14:46:26] (65 ms)  (cache)
+[05. 11. 2021 14:46:26] (319 ms) /kontakty/ (cache)
+[05. 11. 2021 14:46:27] (235 ms) /aktuality/
+[05. 11. 2021 14:46:27] (156 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[05. 11. 2021 14:46:27] (156 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[05. 11. 2021 14:46:28] (277 ms) /pro-developery/ (cache)
+[05. 11. 2021 14:46:28] (229 ms) /pro-stavebni-firmy/ (cache)
+[05. 11. 2021 14:46:28] (234 ms) /pro-projektanty/ (cache)
+[05. 11. 2021 14:46:29] (224 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 15:23:51] (113 ms) /cgi-bin/mt/mt-atom.cgi/
+[05. 11. 2021 15:30:10] (84 ms)  (cache)
+[05. 11. 2021 17:05:21] (424 ms)  (cache)
+[05. 11. 2021 17:05:22] (267 ms) /kontakty/ (cache)
+[05. 11. 2021 17:05:22] (293 ms) /aktuality/
+[05. 11. 2021 17:05:23] (142 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[05. 11. 2021 17:05:23] (141 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[05. 11. 2021 17:05:23] (244 ms) /pro-developery/ (cache)
+[05. 11. 2021 17:05:23] (248 ms) /pro-stavebni-firmy/ (cache)
+[05. 11. 2021 17:05:24] (273 ms) /pro-projektanty/ (cache)
+[05. 11. 2021 17:05:24] (239 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 18:01:27] (77 ms) /pro-stavebni-firmy/ (cache)
+[05. 11. 2021 18:29:53] (446 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 18:30:04] (197 ms) /kontakty/
+[05. 11. 2021 18:30:11] (132 ms) /pro-verejnost/
+[05. 11. 2021 18:32:16] (199 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 18:33:05] (117 ms) /kontakty/
+[05. 11. 2021 18:33:08] (155 ms) /pro-verejnost/
+[05. 11. 2021 18:33:10] (232 ms) /kontakty/
+[05. 11. 2021 18:33:14] (128 ms) /pro-verejnost/
+[05. 11. 2021 19:04:40] (462 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 19:04:45] (119 ms) /pro-verejnost/
+[05. 11. 2021 19:11:48] (423 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 19:18:17] (442 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 19:43:16] (59 ms) /pro-verejnost/ (cache)
+[05. 11. 2021 22:00:51] (485 ms)  (cache)
+[05. 11. 2021 23:38:30] (512 ms)  (cache)
+[05. 11. 2021 23:39:02] (17 ms)  (cache)

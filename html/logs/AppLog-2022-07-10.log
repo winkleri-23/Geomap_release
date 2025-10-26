@@ -1,0 +1,47 @@
+[10. 07. 2022 0:10:24] (130 ms) /.env/
+[10. 07. 2022 0:56:39] (85 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[10. 07. 2022 1:58:41] (143 ms) /.env/
+[10. 07. 2022 2:11:53] (404 ms) /pro-verejnost/ (cache)
+[10. 07. 2022 2:12:54] (325 ms)  (cache)
+[10. 07. 2022 2:41:24] (88 ms)  (cache)
+[10. 07. 2022 2:46:37] (20 ms)  (cache)
+[10. 07. 2022 4:41:07] (456 ms)  (cache)
+[10. 07. 2022 6:16:03] (85 ms)  (cache)
+[10. 07. 2022 7:18:04] (137 ms) /apple-app-site-association/
+[10. 07. 2022 7:18:04] (126 ms) /.well-known/apple-app-site-association/
+[10. 07. 2022 8:51:29] (472 ms)  (cache)
+[10. 07. 2022 9:11:00] (56 ms)  (cache)
+[10. 07. 2022 9:11:01] (17 ms)  (cache)
+[10. 07. 2022 9:13:54] (26 ms)  (cache)
+[10. 07. 2022 10:00:52] (69 ms)  (cache)
+[10. 07. 2022 11:06:08] (70 ms)  (cache)
+[10. 07. 2022 11:15:19] (386 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[10. 07. 2022 11:24:00] (365 ms) /kontakty/
+[10. 07. 2022 11:27:32] (289 ms) /pro-stavebni-firmy/
+[10. 07. 2022 11:30:28] (252 ms) /pro-verejnost/
+[10. 07. 2022 11:42:16] (354 ms) /pro-projektanty/
+[10. 07. 2022 11:52:59] (395 ms) /aktuality/
+[10. 07. 2022 11:57:58] (505 ms) /pro-developery/
+[10. 07. 2022 12:14:02] (479 ms)  (cache)
+[10. 07. 2022 13:12:38] (86 ms)  (cache)
+[10. 07. 2022 13:13:13] (19 ms)  (cache)
+[10. 07. 2022 13:32:19] (91 ms) /humans.txt/
+[10. 07. 2022 13:32:20] (100 ms) /ads.txt/
+[10. 07. 2022 13:32:20] (12 ms)  (cache)
+[10. 07. 2022 13:55:17] (66 ms)  (cache)
+[10. 07. 2022 14:43:45] (78 ms)  (cache)
+[10. 07. 2022 18:43:02] (580 ms) /aktuality/
+[10. 07. 2022 18:44:18] (162 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[10. 07. 2022 18:53:33] (454 ms)  (cache)
+[10. 07. 2022 19:14:07] (72 ms)  (cache)
+[10. 07. 2022 19:14:07] (16 ms)  (cache)
+[10. 07. 2022 20:24:45] (482 ms) /pro-projektanty/ (cache)
+[10. 07. 2022 20:40:45] (65 ms) /pro-projektanty/ (cache)
+[10. 07. 2022 21:51:22] (137 ms) /sitemap/
+[10. 07. 2022 21:51:26] (59 ms) /sitemap/
+[10. 07. 2022 21:51:28] (68 ms) /sitemap/
+[10. 07. 2022 21:51:31] (62 ms) /sitemap.txt/
+[10. 07. 2022 21:51:33] (87 ms) /sitemap.txt/
+[10. 07. 2022 21:51:36] (81 ms) /sitemap.txt/
+[10. 07. 2022 23:50:23] (500 ms)  (cache)
+[10. 07. 2022 23:50:25] (182 ms) /kontakty/

@@ -1,0 +1,211 @@
+body, html {
+	height: 100%;
+	font-size: 11px;
+	overflow-x: hidden;
+}
+body {
+	background: #212D01;
+	margin: 0;
+	padding: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #CCCC99;
+	scrollbar-base-color: #324302; 
+	scrollbar-track-color: #3B5002;
+	scrollbar-face-color: #324302;
+	scrollbar-highlight-color: #324302;
+	scrollbar-3dlight-color: #324302;
+	scrollbar-darkshadow-color: #324302;
+	scrollbar-shadow-color: #324302;
+	scrollbar-arrow-color: #99CC00;
+	
+}
+body table {
+	width: 100%;
+	height: 100%;
+}
+a {
+	color: #99CC00;
+}
+
+#inner {
+	background: url(main-bg_03.gif) no-repeat center center;
+	width: 1000px;
+	height: 785px; 
+	margin-left: auto; 
+	margin-right: auto; 
+	padding: 10px;
+	position: relative;
+}
+#inner h1 a {
+	display: block;
+	width: 236px;
+	height: 49px;
+	margin: 0 auto;
+	margin-top: 30px;
+	text-decoration: none;
+}
+#inner h1 a span {
+	visibility: hidden;
+}
+.clearfloat {
+	clear:both;
+	font-size:1px;
+	height:0pt;
+	line-height:0px;
+}
+#container {
+	width: 100%;
+	height: 482px;
+	top: 76px;
+	position: relative;
+	margin-bottom: 2px;
+}
+/* ie 7 hack */
+html>/**/body #container {
+	top: 70px;
+}
+/* ie < 7 hack */
+* html body #container {
+	top: 12px;
+}
+#leftmenu {
+	margin-top: 190px;
+	width: 180px;
+	float: left;
+	padding: 0px;
+	margin-left: 0;
+}
+#leftmenu li {
+	list-style-type: none;
+	text-align: right;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#leftmenu li a {
+	text-transform: uppercase;
+	color: #CCCC99;
+	text-decoration: none;
+	font-weight: bold;
+
+}
+#leftmenu li a:hover, #leftmenu li a.selected {
+	color: #FF6600;
+}
+#maincontent {
+	width: 274px;
+	height: 271px;
+	overflow: auto;
+	text-align: justify;
+	position: absolute;
+	left: 350px;
+	top: 97px;
+	padding: 10px;
+	line-height: 148%;
+}
+h2 {
+	color: #FF6600;
+	text-align: left;
+}
+h3 {
+	color: #99CC00;
+	text-align: left;
+}
+strong {
+	color: #99CC00;
+}
+#maincontent h2 {
+	font-size: 16px;
+}
+#maincontent ul {
+	padding-left: 15px;
+	margin: 0px;
+}
+#maincontent ul li {
+	list-style-image:  url(bullet-green_03.gif);
+}
+#rightcol {
+	width: 180px;
+	float: right;
+	text-align: left;
+}
+a img  {
+	border: 1px solid #99CC00;
+}
+#gall {
+	height: 182px;
+}
+#gall img {
+	margin-top: 6px;
+}
+#gall a p {
+	background-image:  url(bullet_03.gif);
+	background-repeat: no-repeat;
+	background-position: left;
+	padding-left: 14px;
+}
+#menu {
+	padding: 0px;
+	
+	margin: 0px;
+}
+ul#menu li {
+	list-style-type: none;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+ul#menu li a {
+	text-transform: uppercase;
+	color: #CCCC99;
+	text-decoration: none;
+	font-weight: bold;
+}
+div#menu {
+	line-height: 138%;
+	padding-right: 20px;
+}
+div#menu h2 {
+	font-size: 16px;
+}
+div#menu h3 {
+	font-size: 14px;
+}
+#menu li a:hover, #menu li a.selected {
+	color: #99CC00;
+}
+#download {
+	position: relative;
+	margin-left: 455px;
+	top: 132px;
+}
+/* ie 6 hack */
+* html body #download {
+	top: 70px;
+}
+#download a {
+	background-image:  url(bullet_03.gif);
+	background-repeat: no-repeat;
+	background-position: left;
+	padding-left: 14px;
+	color: #CCCC99;
+	text-transform: uppercase;
+	text-decoration: none;
+	font-weight: bold;
+}
+#previous {
+	padding-left: 13px;
+	margin-right: 47px;
+	background-image: url(bullet_04.gif);
+	background-repeat: no-repeat;
+	background-position: left center;
+	text-decoration: none;
+}
+#next {
+	padding-right: 13px;
+	background-image: url(bullet_03.gif);
+	background-repeat: no-repeat;
+	background-position: right center;
+	text-decoration: none;
+}
+#previous:hover, #next:hover {
+	text-decoration: underline;
+}

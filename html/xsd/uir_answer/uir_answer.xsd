@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema
+	xmlns:dtt="http://dreamcatcher.terraklub.adineo.local/xsd/uir_datatypes"
+	xmlns:udt="http://dreamcatcher.terraklub.adineo.local/xsd/uvis_datatypes"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	xmlns="http://dreamcatcher.terraklub.adineo.local/xsd/uir_answer"
+	targetNamespace="http://dreamcatcher.terraklub.adineo.local/xsd/uir_answer">
+	<xsd:annotation>
+		<xsd:documentation>Schéma pro odpovědi z registru UIR-ADR verze 1.0.2
+Copyright 2000 XYZ Software. Všechna práva vyhrazena</xsd:documentation>
+	</xsd:annotation>
+	<!--zařazení schématu s datovými typy-->
+	<xsd:import namespace="http://dreamcatcher.terraklub.adineo.local/xsd/uvis_datatypes" schemaLocation="http://dreamcatcher.terraklub.adineo.local/xsd/uvis_datatypes/uvis_datatypes.xsd"/>
+	<xsd:import namespace="http://dreamcatcher.terraklub.adineo.local/xsd/uir_datatypes" schemaLocation="http://dreamcatcher.terraklub.adineo.local/xsd/uir_datatypes/uir_datatypes.xsd"/>
+	<xsd:complexType name="shoda">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Definice elementu shody adresy</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="kod" type="xsd:int"/>
+			<xsd:element name="text" type="xsd:string" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<!--konkrétní vrácený záznam-->
+	<xsd:complexType name="zaznam">
+		<xsd:all>
+			<xsd:element name="kod_oblasti" type="udt:kod_oblasti" minOccurs="0"/>
+			<xsd:element name="nazev_oblasti" type="udt:nazev_oblasti" minOccurs="0"/>
+			<xsd:element name="zkratka_oblasti" type="dtt:zkratka_oblasti" minOccurs="0"/>
+			<xsd:element name="kod_nuts_oblasti" type="dtt:kod_nuts_oblasti" minOccurs="0"/>
+			<xsd:element name="kod_kraje" type="udt:kod_kraje" minOccurs="0"/>
+			<xsd:element name="nazev_kraje" type="udt:nazev_kraje" minOccurs="0"/>
+			<xsd:element name="zkratka_kraje" type="dtt:zkratka_kraje" minOccurs="0"/>
+			<xsd:element name="kod_nuts_kraje" type="dtt:kod_nuts_kraje" minOccurs="0"/>
+			<xsd:element name="kod_okresu" type="udt:kod_okresu" minOccurs="0"/>
+			<xsd:element name="nazev_okresu" type="udt:nazev_okresu" minOccurs="0"/>
+			<xsd:element name="zkratka_okresu" type="dtt:zkratka_okresu" minOccurs="0"/>
+			<xsd:element name="kod_nuts_okresu" type="dtt:kod_nuts_okresu" minOccurs="0"/>
+			<xsd:element name="kod_obvodu_orp" type="udt:kod_obvodu_orp" minOccurs="0"/>
+			<xsd:element name="nazev_obvodu_orp" type="udt:nazev_obvodu_orp" minOccurs="0"/>
+			<xsd:element name="kod_obvodu_pou" type="udt:kod_obvodu_pou" minOccurs="0"/>
+			<xsd:element name="nazev_obvodu_pou" type="udt:nazev_obvodu_pou" minOccurs="0"/>
+			<xsd:element name="kod_obce" type="udt:kod_obce" minOccurs="0"/>
+			<xsd:element name="nazev_obce" type="udt:nazev_obce" minOccurs="0"/>
+			<xsd:element name="zkratka_obce" type="dtt:zkratka_obce" minOccurs="0"/>
+			<xsd:element name="kod_nuts_obce" type="dtt:kod_nuts_obce" minOccurs="0"/>
+			<xsd:element name="kod_prazskeho_obvodu" type="udt:kod_prazskeho_obvodu" minOccurs="0"/>
+			<xsd:element name="nazev_prazskeho_obvodu" type="udt:nazev_prazskeho_obvodu" minOccurs="0"/>
+			<xsd:element name="zkratka_prazskeho_obvodu" type="dtt:zkratka_prazskeho_obvodu" minOccurs="0"/>
+			<xsd:element name="kod_statistickeho_obvodu" type="udt:kod_statistickeho_obvodu" minOccurs="0"/>
+			<xsd:element name="nazev_statistickeho_obvodu" type="udt:nazev_statistickeho_obvodu" minOccurs="0"/>
+			<xsd:element name="zkratka_statistickeho_obvodu" type="dtt:zkratka_statistickeho_obvodu" minOccurs="0"/>
+			<xsd:element name="kod_nuts_statistickeho_obvodu" type="dtt:kod_nuts_statistickeho_obvodu" minOccurs="0"/>
+			<xsd:element name="kod_spravniho_obvodu" type="udt:kod_spravniho_obvodu" minOccurs="0"/>
+			<xsd:element name="nazev_spravniho_obvodu" type="udt:nazev_spravniho_obvodu" minOccurs="0"/>
+			<xsd:element name="zkratka_spravniho_obvodu" type="dtt:zkratka_spravniho_obvodu" minOccurs="0"/>
+			<xsd:element name="cislo_spravniho_obvodu" type="dtt:cislo_spravniho_obvodu" minOccurs="0"/>
+			<xsd:element name="kod_mestske_casti" type="udt:kod_mestske_casti" minOccurs="0"/>
+			<xsd:element name="nazev_mestske_casti" type="udt:nazev_mestske_casti" minOccurs="0"/>
+			<xsd:element name="zkratka_mestske_casti" type="dtt:zkratka_mestske_casti" minOccurs="0"/>
+			<xsd:element name="typ_mestske_casti" type="xsd:int" minOccurs="0"/>
+			<xsd:element name="kod_casti_obce" type="udt:kod_casti_obce" minOccurs="0"/>
+			<xsd:element name="nazev_casti_obce" type="udt:nazev_casti_obce" minOccurs="0"/>
+			<xsd:element name="zkratka_casti_obce" type="dtt:zkratka_casti_obce" minOccurs="0"/>
+			<xsd:element name="kod_ulice" type="udt:kod_ulice" minOccurs="0"/>
+			<xsd:element name="nazev_ulice" type="udt:nazev_ulice" minOccurs="0"/>
+			<xsd:element name="zkratka_ulice" type="dtt:zkratka_ulice" minOccurs="0"/>
+			<xsd:element name="kod_objektu" type="udt:kod_objektu" minOccurs="0"/>
+			<xsd:element name="cislo_domovni" type="udt:cislo_domovni" minOccurs="0"/>
+			<xsd:element name="typ_cislo_domovni" type="udt:typ_cislo_domovni" minOccurs="0"/>
+			<xsd:element name="objekt_cislo_domovni" type="dtt:objekt_cislo_domovni" minOccurs="0"/>
+			<xsd:element name="idob" type="dtt:idob" minOccurs="0"/>
+			<xsd:element name="kod_adresy" type="udt:kod_adresy" minOccurs="0"/>
+			<xsd:element name="cislo_orientacni" type="udt:cislo_orientacni" nillable="true" minOccurs="0"/>
+			<xsd:element name="pismeno_cislo_orientacni" type="udt:pismeno_cislo_orientacni" minOccurs="0"/>
+			<xsd:element name="adresa_cislo_orientacni" type="dtt:adresa_cislo_orientacni" minOccurs="0"/>
+			<xsd:element name="pcd" type="dtt:pcd" nillable="true" minOccurs="0"/>
+			<xsd:element name="x" type="dtt:x" minOccurs="0"/>
+			<xsd:element name="y" type="dtt:y" minOccurs="0"/>
+			<xsd:element name="dorucovaci_adresa" type="xsd:string" minOccurs="0"/>
+			<xsd:element name="psc" type="udt:psc" minOccurs="0"/>
+			<xsd:element name="nazev_posty" type="udt:nazev_posty" minOccurs="0"/>
+			<xsd:element name="zkratka_posty" type="dtt:zkratka_posty" minOccurs="0"/>
+			<xsd:element name="stav" type="xsd:int" minOccurs="0"/>
+			<xsd:element name="vznik_dne" type="dtt:vznik_dne" nillable="true" minOccurs="0"/>
+			<xsd:element name="vznik_popis" type="dtt:vznik_popis" minOccurs="0"/>
+			<xsd:element name="zanik_dne" type="dtt:zanik_dne" nillable="true" minOccurs="0"/>
+			<xsd:element name="zanik_popis" type="dtt:zanik_popis" minOccurs="0"/>
+			<xsd:element name="platnost_od" type="xsd:date" minOccurs="0"/>
+			<xsd:element name="platnost_do" type="xsd:date" minOccurs="0"/>
+		</xsd:all>
+	</xsd:complexType>
+	<!--vlastní jednotlivá odpověď, identifikovaná jedinečným ID. Může obsahovat více záznamů-->
+	<xsd:complexType name="odpoved">
+		<xsd:sequence>
+			<xsd:element name="pomocne_id" type="xsd:int" minOccurs="0"/>
+			<xsd:element name="error" type="dtt:error_uir" minOccurs="0"/>
+			<xsd:element name="shoda" type="shoda"/>
+			<xsd:element name="pocet_zaznamu" type="xsd:int"/>
+			<xsd:element name="zaznam" type="zaznam" minOccurs="0" maxOccurs="unbounded"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<!--definice kořenového elementu dokumentu s příslušnými parametry-->
+	<xsd:element name="uir_odpovedi">
+		<xsd:complexType>
+			<xsd:sequence>
+				<xsd:element name="odpoved" type="odpoved" maxOccurs="unbounded"/>
+			</xsd:sequence>
+			<xsd:attribute name="odpoved_datum_cas" type="xsd:dateTime" use="required"/>
+			<xsd:attribute name="odpoved_pocet" type="xsd:int" use="required"/>
+			<xsd:attribute name="odpoved_typ" type="xsd:string" use="optional"/>
+			<xsd:attribute name="vystup_format" type="xsd:string" use="optional"/>
+			<xsd:attribute name="validation_xslt" type="xsd:string" use="optional"/>
+		</xsd:complexType>
+		<xsd:unique name="pomocne_id">
+			<xsd:selector xpath="odpoved/pomocne_id"/>
+			<xsd:field xpath="pomocne_id"/>
+		</xsd:unique>
+	</xsd:element>
+</xsd:schema>

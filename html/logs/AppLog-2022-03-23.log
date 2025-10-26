@@ -1,0 +1,121 @@
+[23. 03. 2022 0:34:59] (535 ms)  (cache)
+[23. 03. 2022 2:26:24] (77 ms) /wp-content/plugins/ioptimization/IOptimize.php/
+[23. 03. 2022 2:42:50] (151 ms) /.env/
+[23. 03. 2022 3:19:19] (126 ms) /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php/
+[23. 03. 2022 3:39:01] (135 ms) /blog/ALFA_DATA/alfacgiapi/
+[23. 03. 2022 3:41:36] (16 ms)  (cache)
+[23. 03. 2022 4:33:08] (535 ms)  (cache)
+[23. 03. 2022 5:19:38] (547 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 5:19:54] (164 ms) /kontakty/
+[23. 03. 2022 5:19:59] (174 ms) /pro-verejnost/
+[23. 03. 2022 5:24:51] (20 ms)  (cache)
+[23. 03. 2022 5:26:36] (319 ms) /admin/fileupload/server/php/index.php
+[23. 03. 2022 5:55:26] (71 ms)  (cache)
+[23. 03. 2022 7:08:59] (56 ms)  (cache)
+[23. 03. 2022 8:05:50] (454 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 8:05:54] (269 ms) /kontakty/
+[23. 03. 2022 8:06:09] (227 ms) /kontakty/
+[23. 03. 2022 8:06:10] (230 ms) /pro-verejnost/
+[23. 03. 2022 8:08:55] (171 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 8:13:08] (423 ms)  (cache)
+[23. 03. 2022 8:15:26] (319 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 8:22:14] (529 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 8:22:25] (140 ms) /pro-verejnost/
+[23. 03. 2022 8:22:28] (178 ms) /pro-verejnost/
+[23. 03. 2022 8:22:32] (129 ms) /pro-verejnost/
+[23. 03. 2022 8:23:13] (33 ms)  (cache)
+[23. 03. 2022 8:26:29] (65 ms)  (cache)
+[23. 03. 2022 8:33:10] (128 ms) /1index.php/
+[23. 03. 2022 8:33:10] (162 ms) /wikindex.php/
+[23. 03. 2022 8:33:10] (120 ms) /3index.php/
+[23. 03. 2022 8:33:10] (174 ms) /class-wp-widget-archives.php/
+[23. 03. 2022 8:33:10] (163 ms) /2index.php/
+[23. 03. 2022 8:33:10] (170 ms) /admin.php/
+[23. 03. 2022 8:48:53] (374 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 8:49:12] (271 ms) /kontakty/
+[23. 03. 2022 8:49:26] (160 ms) /pro-verejnost/
+[23. 03. 2022 8:56:51] (458 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 8:58:27] (199 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:00:35] (223 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:00:44] (209 ms) /pro-verejnost/
+[23. 03. 2022 9:05:45] (494 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:15:28] (529 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:17:12] (143 ms) /pro-verejnost/
+[23. 03. 2022 9:17:18] (216 ms) /pro-verejnost/
+[23. 03. 2022 9:17:20] (154 ms) /pro-verejnost/
+[23. 03. 2022 9:17:20] (186 ms) /pro-verejnost/
+[23. 03. 2022 9:17:21] (251 ms) /pro-verejnost/
+[23. 03. 2022 9:17:21] (221 ms) /pro-verejnost/
+[23. 03. 2022 9:17:22] (263 ms) /kontakty/
+[23. 03. 2022 9:17:35] (207 ms) /pro-verejnost/
+[23. 03. 2022 9:17:37] (166 ms) /pro-verejnost/
+[23. 03. 2022 9:25:00] (60 ms)  (cache)
+[23. 03. 2022 9:25:00] (28 ms)  (cache)
+[23. 03. 2022 9:25:04] (446 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:29:35] (74 ms)  (cache)
+[23. 03. 2022 9:45:54] (537 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:56:37] (487 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 9:56:40] (173 ms) /kontakty/
+[23. 03. 2022 9:56:45] (149 ms) /pro-verejnost/
+[23. 03. 2022 9:56:49] (206 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 10:02:08] (441 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 10:06:06] (67 ms) /license.php/
+[23. 03. 2022 10:10:36] (528 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 10:12:12] (188 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 10:20:51] (565 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 10:25:52] (458 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 10:33:25] (288 ms) /pro-verejnost/
+[23. 03. 2022 11:22:57] (579 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 11:23:01] (310 ms) /kontakty/
+[23. 03. 2022 11:23:04] (142 ms) /pro-verejnost/
+[23. 03. 2022 11:31:39] (82 ms)  (cache)
+[23. 03. 2022 11:36:00] (588 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 11:40:25] (345 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 11:43:53] (366 ms) /pro-verejnost/
+[23. 03. 2022 11:49:20] (452 ms) /pro-verejnost/
+[23. 03. 2022 11:49:39] (263 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 11:49:49] (236 ms) /pro-verejnost/
+[23. 03. 2022 11:49:53] (193 ms) /pro-verejnost/
+[23. 03. 2022 11:49:54] (128 ms) /pro-verejnost/
+[23. 03. 2022 11:50:01] (157 ms) /pro-verejnost/
+[23. 03. 2022 11:53:34] (168 ms) /pro-verejnost/
+[23. 03. 2022 12:00:01] (457 ms)  (cache)
+[23. 03. 2022 12:23:05] (538 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 12:23:15] (275 ms) /kontakty/
+[23. 03. 2022 12:23:22] (184 ms) /pro-verejnost/
+[23. 03. 2022 12:59:01] (467 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 12:59:20] (269 ms) /pro-stavebni-firmy/
+[23. 03. 2022 13:09:11] (458 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 13:29:16] (475 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 13:56:58] (465 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 14:00:56] (389 ms) /pro-verejnost/
+[23. 03. 2022 14:09:41] (443 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 14:28:05] (404 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 14:44:52] (497 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 14:45:13] (331 ms) /kontakty/
+[23. 03. 2022 14:45:21] (223 ms) /pro-verejnost/
+[23. 03. 2022 15:07:37] (568 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 15:16:30] (484 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 15:20:24] (75 ms)  (cache)
+[23. 03. 2022 15:20:25] (121 ms) /ads.txt/
+[23. 03. 2022 15:32:08] (559 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 15:35:40] (468 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 15:37:46] (252 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 15:43:11] (69 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 15:47:39] (502 ms) /kontakty/ (cache)
+[23. 03. 2022 15:53:22] (75 ms) /kontakty/ (cache)
+[23. 03. 2022 16:04:33] (286 ms)  (cache)
+[23. 03. 2022 16:16:50] (185 ms) /pro-verejnost/
+[23. 03. 2022 16:21:43] (441 ms) /pro-verejnost/
+[23. 03. 2022 16:25:12] (30 ms)  (cache)
+[23. 03. 2022 16:57:54] (71 ms)  (cache)
+[23. 03. 2022 17:10:39] (52 ms)  (cache)
+[23. 03. 2022 17:55:08] (72 ms)  (cache)
+[23. 03. 2022 17:55:09] (442 ms) /kontakty/ (cache)
+[23. 03. 2022 18:55:18] (76 ms)  (cache)
+[23. 03. 2022 18:58:50] (501 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 20:10:39] (671 ms)  (cache)
+[23. 03. 2022 20:11:56] (118 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[23. 03. 2022 20:12:19] (280 ms) /pro-verejnost/
+[23. 03. 2022 20:30:15] (524 ms) /pro-verejnost/ (cache)
+[23. 03. 2022 21:02:14] (383 ms) /pro-verejnost/

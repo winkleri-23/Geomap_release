@@ -1,0 +1,189 @@
+[18. 11. 2021 0:09:30] (85 ms) /administrator/manifests/files/joomla.xml/
+[18. 11. 2021 0:09:38] (104 ms) /language/en-GB/en-GB.xml/
+[18. 11. 2021 0:09:45] (589 ms)  (cache)
+[18. 11. 2021 0:09:57] (178 ms) /assets/ckeditor/kcfinder/upload.php/
+[18. 11. 2021 0:10:11] (274 ms) /assets/ckeditor/kcfinder/upload/files/up.php.jd/
+[18. 11. 2021 0:10:25] (77 ms) /assets/admin/ckeditor/kcfinder/upload.php/
+[18. 11. 2021 0:10:34] (198 ms) /assets/admin/ckeditor/kcfinder/upload/files/up.php.jd/
+[18. 11. 2021 0:10:42] (255 ms) /assets/plugins/ckeditor/kcfinder/upload.php/
+[18. 11. 2021 0:10:49] (253 ms) /assets/plugins/ckeditor/kcfinder/upload/files/up.php.jd/
+[18. 11. 2021 0:10:56] (473 ms) /admin/ckeditor/kcfinder/upload.php
+[18. 11. 2021 0:11:04] (64 ms) /admin/ckeditor/kcfinder/upload/files/up.php.jd
+[18. 11. 2021 0:11:16] (100 ms) /libraries/jscripts/kcfinder/upload.php/
+[18. 11. 2021 0:11:23] (90 ms) /libraries/jscripts/kcfinder/upload/files/up.php.jd/
+[18. 11. 2021 0:11:29] (254 ms) /ckeditor/kcfinder/upload.php/
+[18. 11. 2021 0:11:36] (231 ms) /ckeditor/kcfinder/upload/files/up.php.jd/
+[18. 11. 2021 0:12:08] (75 ms) /scripts/jquery/kcfinder/upload.php/
+[18. 11. 2021 0:12:17] (119 ms) /scripts/jquery/kcfinder/upload/files/up.php.jd/
+[18. 11. 2021 0:12:27] (248 ms) /kcfinder-2.51/upload.php/
+[18. 11. 2021 0:12:37] (278 ms) /kcfinder-2.51/upload/files/up.php.jd/
+[18. 11. 2021 0:13:00] (21 ms)  (cache)
+[18. 11. 2021 0:13:06] (24 ms)  (cache)
+[18. 11. 2021 0:13:19] (335 ms) /pro-developery/ (cache)
+[18. 11. 2021 0:13:28] (64 ms) /admin/login.php
+[18. 11. 2021 0:13:40] (82 ms) /application/configs/application.ini/
+[18. 11. 2021 0:13:53] (82 ms)  (cache)
+[18. 11. 2021 0:13:58] (29 ms)  (cache)
+[18. 11. 2021 0:14:05] (78 ms)  (cache)
+[18. 11. 2021 0:27:36] (389 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 0:45:25] (82 ms)  (cache)
+[18. 11. 2021 0:45:27] (580 ms) /kontakty/ (cache)
+[18. 11. 2021 0:45:29] (252 ms) /aktuality/
+[18. 11. 2021 0:45:31] (150 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[18. 11. 2021 0:45:33] (218 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[18. 11. 2021 0:45:35] (19 ms) /pro-developery/ (cache)
+[18. 11. 2021 0:45:42] (252 ms) /pro-projektanty/ (cache)
+[18. 11. 2021 0:45:44] (229 ms) /pro-stavebni-firmy/ (cache)
+[18. 11. 2021 0:45:47] (355 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 1:05:45] (76 ms)  (cache)
+[18. 11. 2021 1:17:21] (104 ms) /wp-admin/
+[18. 11. 2021 1:20:38] (233 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 1:48:44] (66 ms)  (cache)
+[18. 11. 2021 3:17:15] (130 ms)  (cache)
+[18. 11. 2021 3:28:11] (493 ms) /aktuality/
+[18. 11. 2021 5:03:33] (330 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[18. 11. 2021 5:03:35] (114 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[18. 11. 2021 5:03:40] (220 ms) /kontakty/
+[18. 11. 2021 5:03:43] (484 ms) /pro-stavebni-firmy/
+[18. 11. 2021 5:03:46] (444 ms) /pro-verejnost/
+[18. 11. 2021 5:04:00] (411 ms) /pro-projektanty/
+[18. 11. 2021 5:04:15] (535 ms) /aktuality/
+[18. 11. 2021 5:04:21] (489 ms) /pro-developery/
+[18. 11. 2021 6:02:23] (509 ms)  (cache)
+[18. 11. 2021 6:31:06] (405 ms) /pro-stavebni-firmy/ (cache)
+[18. 11. 2021 6:52:29] (348 ms) /aktuality/prodavame-vyrazene-pristroje-totalni-stanice-trimble-5600-nivelacni-pristroj-ni-/ (cache)
+[18. 11. 2021 7:11:57] (69 ms)  (cache)
+[18. 11. 2021 7:11:57] (15 ms)  (cache)
+[18. 11. 2021 7:11:57] (25 ms)  (cache)
+[18. 11. 2021 7:11:57] (63 ms)  (cache)
+[18. 11. 2021 7:37:57] (439 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 7:47:01] (120 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[18. 11. 2021 8:13:07] (647 ms)  (cache)
+[18. 11. 2021 8:13:19] (20 ms)  (cache)
+[18. 11. 2021 8:13:19] (15 ms)  (cache)
+[18. 11. 2021 8:13:20] (19 ms)  (cache)
+[18. 11. 2021 8:13:22] (270 ms)  (cache)
+[18. 11. 2021 8:13:23] (519 ms) /aktuality/
+[18. 11. 2021 8:13:24] (183 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[18. 11. 2021 8:13:30] (301 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[18. 11. 2021 8:13:32] (269 ms) /pro-developery/ (cache)
+[18. 11. 2021 8:13:33] (255 ms) /pro-stavebni-firmy/ (cache)
+[18. 11. 2021 8:13:34] (282 ms) /pro-projektanty/ (cache)
+[18. 11. 2021 8:13:35] (263 ms) /kontakty/ (cache)
+[18. 11. 2021 8:13:36] (394 ms) /aktuality/
+[18. 11. 2021 8:13:36] (144 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[18. 11. 2021 8:13:37] (158 ms) /aktuality/nova-stavba-v-centru-prahy/
+[18. 11. 2021 8:13:37] (181 ms) /pro-developery/
+[18. 11. 2021 8:13:38] (248 ms) /pro-stavebni-firmy/
+[18. 11. 2021 8:13:38] (141 ms) /pro-projektanty/
+[18. 11. 2021 8:13:39] (234 ms) /kontakty/
+[18. 11. 2021 8:17:37] (101 ms)  (cache)
+[18. 11. 2021 8:30:40] (481 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 8:59:28] (560 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 9:16:15] (448 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 10:18:13] (500 ms) /kontakty/ (cache)
+[18. 11. 2021 10:23:08] (90 ms)  (cache)
+[18. 11. 2021 10:23:09] (77 ms)  (cache)
+[18. 11. 2021 10:23:47] (703 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 10:26:58] (464 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 10:35:10] (113 ms)  (cache)
+[18. 11. 2021 10:35:12] (5029 ms)  (cache)
+[18. 11. 2021 10:35:15] (84 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 10:45:26] (490 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:14:50] (704 ms) /kontakty/ (cache)
+[18. 11. 2021 11:17:20] (515 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:21:05] (447 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:23:28] (238 ms) /kontakty/ (cache)
+[18. 11. 2021 11:33:50] (122 ms)  (cache)
+[18. 11. 2021 11:40:05] (113 ms)  (cache)
+[18. 11. 2021 11:40:09] (59 ms) /kontakty/ (cache)
+[18. 11. 2021 11:40:11] (64 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:40:13] (24 ms) /pro-projektanty/ (cache)
+[18. 11. 2021 11:40:15] (43 ms) /pro-stavebni-firmy/ (cache)
+[18. 11. 2021 11:40:17] (76 ms) /pro-developery/ (cache)
+[18. 11. 2021 11:40:20] (592 ms) /aktuality/
+[18. 11. 2021 11:47:27] (76 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:50:49] (871 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:50:51] (67 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 11:57:46] (673 ms) /kontakty/ (cache)
+[18. 11. 2021 12:05:02] (302 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[18. 11. 2021 12:06:12] (322 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 12:10:17] (458 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 12:10:58] (225 ms) /kontakty/
+[18. 11. 2021 12:11:06] (451 ms) /pro-verejnost/
+[18. 11. 2021 12:21:15] (460 ms)  (cache)
+[18. 11. 2021 12:21:15] (288 ms) /kontakty/ (cache)
+[18. 11. 2021 12:21:16] (647 ms) /aktuality/
+[18. 11. 2021 12:21:16] (60 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[18. 11. 2021 12:21:17] (228 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[18. 11. 2021 12:21:17] (372 ms) /pro-developery/ (cache)
+[18. 11. 2021 12:21:17] (300 ms) /pro-stavebni-firmy/ (cache)
+[18. 11. 2021 12:21:18] (368 ms) /pro-projektanty/ (cache)
+[18. 11. 2021 12:21:18] (274 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 12:23:27] (222 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 12:46:48] (530 ms) /aktuality/
+[18. 11. 2021 12:55:44] (749 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 13:14:55] (368 ms) /aktuality/prodavame-vyrazene-pristroje-totalni-stanice-trimble-5600-nivelacni-pristroj-ni-/ (cache)
+[18. 11. 2021 13:25:02] (67 ms)  (cache)
+[18. 11. 2021 13:30:16] (139 ms) /pro-projektanty/ (cache)
+[18. 11. 2021 14:00:18] (373 ms) /admin/
+[18. 11. 2021 14:00:24] (73 ms) /admin/
+[18. 11. 2021 14:00:30] (230 ms) /admin/clanek/
+[18. 11. 2021 14:00:44] (617 ms) /admin/clanek/3/editace/
+[18. 11. 2021 14:00:57] (177 ms) /admin/clanek/3/aktualizovat/
+[18. 11. 2021 14:00:58] (853 ms) /admin/clanek/vsechny/
+[18. 11. 2021 14:01:03] (605 ms) /admin/clanek/1/editace/
+[18. 11. 2021 14:01:07] (140 ms) /admin/clanek/1/aktualizovat/
+[18. 11. 2021 14:01:07] (296 ms) /admin/clanek/vsechny/
+[18. 11. 2021 14:01:19] (168 ms) /admin/clanek/2/editace/
+[18. 11. 2021 14:01:38] (589 ms) /admin/clanek/2/editace/
+[18. 11. 2021 14:01:39] (102 ms) /admin/clanek/2/aktualizovat/
+[18. 11. 2021 14:01:40] (665 ms) /admin/clanek/vsechny/
+[18. 11. 2021 14:01:46] (635 ms) /admin/clanek/1/editace/
+[18. 11. 2021 14:02:06] (107 ms) /admin/clanek/1/aktualizovat/
+[18. 11. 2021 14:02:06] (174 ms) /admin/clanek/vsechny/
+[18. 11. 2021 14:02:10] (311 ms) /admin/stranka/
+[18. 11. 2021 14:02:14] (142 ms) /admin/promo/
+[18. 11. 2021 14:02:15] (229 ms) /admin/stranka/
+[18. 11. 2021 14:02:18] (202 ms) /admin/stranka/6/detail/
+[18. 11. 2021 14:02:23] (233 ms) /admin/stranka/
+[18. 11. 2021 14:02:25] (165 ms) /admin/stranka/3/detail/
+[18. 11. 2021 14:02:28] (180 ms) /admin/stranka/3/editace/
+[18. 11. 2021 14:02:32] (124 ms) /admin/stranka/3/aktualizovat/
+[18. 11. 2021 14:02:33] (190 ms) /admin/stranka/vsechny/
+[18. 11. 2021 14:02:39] (616 ms) /admin/dokument/
+[18. 11. 2021 14:02:41] (460 ms) /admin/obrazek/
+[18. 11. 2021 14:02:51] (61 ms) /admin/
+[18. 11. 2021 14:02:54] (428 ms) /admin/clanek/
+[18. 11. 2021 14:02:58] (532 ms) /admin/clanek/archivni/
+[18. 11. 2021 14:03:01] (395 ms) /admin/clanek/publikovane/
+[18. 11. 2021 14:43:24] (673 ms) /pro-stavebni-firmy/ (cache)
+[18. 11. 2021 15:03:17] (487 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 15:06:33] (387 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 15:11:18] (630 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 15:23:52] (610 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 15:33:30] (470 ms) /wp-admin/css/
+[18. 11. 2021 15:34:01] (107 ms) /.well-known/
+[18. 11. 2021 15:34:31] (101 ms) /sites/default/files/
+[18. 11. 2021 15:34:59] (434 ms) /admin/controller/extension/extension/
+[18. 11. 2021 15:47:22] (776 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 16:09:09] (426 ms) /kontakty/ (cache)
+[18. 11. 2021 16:17:44] (381 ms)  (cache)
+[18. 11. 2021 16:17:46] (67 ms) /kontakty/ (cache)
+[18. 11. 2021 17:24:08] (85 ms)  (cache)
+[18. 11. 2021 18:30:28] (330 ms) /wp-admin/css/
+[18. 11. 2021 18:31:07] (201 ms) /.well-known/
+[18. 11. 2021 18:31:43] (114 ms) /sites/default/files/
+[18. 11. 2021 18:32:20] (446 ms) /admin/controller/extension/extension/
+[18. 11. 2021 19:05:22] (808 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 19:16:12] (302 ms) /google-sitemap.xml/google-sitemap.xml/
+[18. 11. 2021 19:37:39] (104 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 20:11:39] (726 ms) /pro-verejnost/ (cache)
+[18. 11. 2021 20:12:01] (368 ms) /kontakty/
+[18. 11. 2021 20:12:07] (384 ms) /pro-verejnost/
+[18. 11. 2021 21:15:47] (134 ms) /wp-login.php/
+[18. 11. 2021 23:01:56] (468 ms)  (cache)
+[18. 11. 2021 23:32:16] (125 ms)  (cache)
+[18. 11. 2021 23:53:04] (124 ms)  (cache)
+[18. 11. 2021 23:53:05] (489 ms) /kontakty/ (cache)
+[18. 11. 2021 23:53:05] (72 ms) /kontakty/ (cache)

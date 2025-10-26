@@ -1,0 +1,164 @@
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {
+    outline: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    background: transparent;
+    font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+
+blockquote, q {
+    quotes: none;
+}
+blockquote:before, blockquote:after, q:before, q:after {
+    content: '';
+    content: none;
+}
+:focus {
+    outline: 0;
+}
+
+/*basic items locations*/
+.left {
+    float: left;
+}
+.right {
+    float: right;
+}
+.img-float-left {
+    margin-right: 10px;
+    float: left;
+    display:block;
+    border:5px solid #9ed644;
+    border-radius: 3px;
+}
+.hilite {
+    font-weight:bold;
+    color: #686d1e !important;
+}
+span.anotace {
+    text-align:center;
+    display:block; 
+    color:white;
+    font-size:12px;
+    
+}
+span.anotace span {
+    height:35px;
+    overflow:hidden;
+    display:block;
+}
+
+.img-float-right {
+    margin-left: 5px;
+    float: right;
+    border:5px solid #9ed644;
+    border-radius: 3px;
+    display:block;
+}
+img.border {
+  border:5px solid #9ed644;
+  border-radius: 3px;
+}
+.spacer {
+    clear: both;
+    height: 0px;
+}
+.spacer10 {
+    clear: both;
+    height: 10px;
+}
+.hidden {
+    display:none;
+}
+.spaceman{
+	position:absolute;
+	left: -2000px;
+	top:auto;
+	width:1px;
+	height:1px;
+	overflow:hidden;
+}
+.break {
+  clear:left;
+}
+
+ul.crossroad-annotation {
+  margin: 6px 10px 10px 0px;
+}
+ul.crossroad-annotation li {
+  list-style:none;
+  width:44%;
+  min-height:100px;
+  padding:8px;
+  margin:3px;
+  display:block;
+  float:left;
+  background-color:#83cf0b;
+  border-radius: 10px;
+}
+ul.crossroad-annotation li a {
+  color:white;
+  font-weight:lighter;
+  font-size:1.4em;
+  text-decoration:none; 
+}
+ul.crossroad-annotation li p {
+  margin-left:0px;
+  padding-left:0px;
+}
+
+/*main content elements*/
+h1 {
+    font-size:1.8em;
+    padding: 15px 10px 0px 10px;
+    margin:0px;
+    font-weight:lighter;
+    clear:both;
+}
+h2 {
+    font-size:1.6em;
+    font-weight:lighter;
+    padding: 12px 10px 0px 10px;
+    margin:0px;
+    clear:both;
+}
+
+h3 {
+    font-size:1.4em;
+    font-weight:lighter;
+    padding: 10px 10px 0px 10px;
+    margin:0px;
+    clear:both;
+}
+p {
+    font-size:0.9em;
+    line-height:auto;
+    padding: 6px 10px 5px 10px;
+}
+a, a:visited {
+  
+  text-decoration:underline;
+}
+a:hover {
+  text-decoration:none;
+}
+ul {
+    list-style-type:disc;
+    margin: 6px 10px 10px 5px;
+    font-size:1em;
+}
+ul li {
+   font-size:0.9em;
+}
+ul li ul {
+  font-size:1.1em;
+}
+ol {
+    margin: 6px 10px 10px 5px;
+    font-size:1em;
+}
+ol li {
+    padding-bottom:10px;
+   font-size:0.9em;
+}

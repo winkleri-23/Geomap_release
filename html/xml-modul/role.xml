@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul ico="fa-reddit" jazykove_zavisle="0" publikovatelne="0" nazev="role" editovatelne="1" skupina_modulu="system" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/DefiniceModul.xsd">
+    <databaze>
+        <tabulka nazev="sys_tab__role" alias="RO"/>
+        <id_sloupec nazev="id_role"/>
+        <nazev_sloupec nazev="popisek_role"/>
+    </databaze>
+    <obecne_informace>
+        <popisek>modul-role-title</popisek>
+        <napoveda>modul-role-help</napoveda>
+        <zaznamu_na_stranku>10</zaznamu_na_stranku>
+    </obecne_informace>
+    <hlavicka_seznam>
+        <hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/role/</hlavicka>
+    </hlavicka_seznam>
+    <razeni_seznam>
+        <razeni smer_razeni="ASC" popisek="eneral-description" nazev="popisek_role"/>
+        <razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_role"/>
+        <razeni smer_razeni="ASC" popisek="general-id" nazev="id_role"/>
+    </razeni_seznam>
+    <predfiltr_seznam>
+        <predfiltr popisek="general-all" nazev="vsechny" rezim="admin">RO.je_aktivni = 1</predfiltr>
+    </predfiltr_seznam>
+    <akce_seznam>
+        <akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+        <akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-delete" nazev="smazat" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+        <akce popisek="general-insert" nazev="vlozit" rezim="admin" globalni="0" zobrazeno="0"/>
+        <akce popisek="general-new-post" nazev="editace" rezim="admin" globalni="1" zobrazeno="1"/>
+    </akce_seznam>
+    <role_seznam>
+        <role rezim="admin" role="administrator"/>
+    </role_seznam>
+    <skupina_seznam>
+        <skupina nazev="obecne_informace" seznam="0">
+            <popisek>general-general-information</popisek>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="popisek_role" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+                    <popisek>general-description</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="popisek_role"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_role" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+                    <popisek>general-title</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="nazev_role"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="modul" seznam="1">
+            <popisek>general-entitled-to-modul</popisek>
+            <databaze>
+                <tabulka nazev="sys_vaz__role__modul" alias="VROMO"/>
+                <id_sloupec nazev="id_role_modul"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_modul" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-modul</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_modul"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" preklad="1">
+                        <tabulka nazev="sys_tab__modul" alias="STM"/>
+                        <id_sloupec nazev="id_modul"/>
+                        <nazev_sloupec nazev="popisek_modul"/>
+                    </ciselnik>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="stranka" seznam="1">
+            <popisek>general-entitled-to-page</popisek>
+            <databaze>
+                <tabulka nazev="sys_vaz__role__stranka" alias="SROST"/>
+                <id_sloupec nazev="id_role_stranka"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_stranka" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-page</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_stranka"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy">
+                        <tabulka nazev="tab__stranka" alias="TST"/>
+                        <id_sloupec nazev="id_stranka"/>
+                        <nazev_sloupec nazev="nazev_stranka"/>
+                        <sql>
+                            SELECT
+                            TST1.id_stranka,
+                            CONCAT(
+                            CONCAT(CJA.kod_jazyk,' / '),
+                            IFNULL(CONCAT(TST10.nazev_stranka,' / '),''),
+                            IFNULL(CONCAT(TST9.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST8.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST7.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST6.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST5.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST4.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST3.nazev_stranka,' / ') ,''),
+                            IFNULL(CONCAT(TST2.nazev_stranka,' / ') ,''),
+                            IFNULL(TST1.nazev_stranka,'')
+                            ) as nazev_stranka,
+                            TST1.nazev_pro_uri_stranka,
+                            TST1.je_aktivni,
+                            TST1.je_systemovy
+                            FROM
+                            tab__stranka TST1
+                            LEFT OUTER JOIN cis__jazyk CJA ON (CJA.id_jazyk = TST1.id_jazyk)
+                            LEFT OUTER JOIN tab__stranka TST2  ON (TST1.id_stranka_nadrizena = TST2.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST3  ON (TST2.id_stranka_nadrizena = TST3.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST4  ON (TST3.id_stranka_nadrizena = TST4.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST5  ON (TST4.id_stranka_nadrizena = TST5.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST6  ON (TST5.id_stranka_nadrizena = TST6.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST7  ON (TST6.id_stranka_nadrizena = TST7.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST8  ON (TST7.id_stranka_nadrizena = TST8.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST9  ON (TST8.id_stranka_nadrizena = TST9.id_stranka)
+                            LEFT OUTER JOIN tab__stranka TST10 ON (TST9.id_stranka_nadrizena = TST10.id_stranka)
+                            WHERE
+                            TST1.je_aktivni = 1
+                            AND TST1.je_chranena_stranka = 1
+                            ORDER BY
+                            nazev_stranka
+                        </sql>
+                    </ciselnik>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+    </skupina_seznam>
+</modul>

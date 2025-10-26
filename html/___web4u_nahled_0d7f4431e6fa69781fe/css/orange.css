@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  text-align: center;
+}
+
+#container {
+  width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+#menu {
+  width: 200px;
+  float: left;
+}
+
+#menu li {
+  overflow: hidden;
+}
+
+#page {
+  margin-left: 210px;
+}
+
+.clearer {
+ clear: both;
+}
+body {
+  font-family: Tahoma;
+  font-size: 10pt;
+  background-color: #D6D6D6;  
+}
+
+#container {
+  border-style: solid;
+  border-width: 0 3px 3px 3px;
+  border-color: #CECECE;
+  background-color: #FFFFFF;
+}
+
+#header {
+  background-color: #F27B07;
+  padding: 10px;
+}
+
+#header h1 {
+  font-size: 24pt;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+#header a {
+  text-decoration: none;
+}
+
+#main h2 {
+  font-size: 14pt;
+  margin: 8px 0 4px 0;
+  padding: 0 12px 0 8px;
+  border-style: solid;
+  border-width: 0 0 2px 0;
+  border-color: #CECECE;
+}
+
+#page h3 {
+  font-size: 12pt;
+  margin: 8px 0 4px 0;
+  padding: 0 12px 0 8px;
+}
+
+#menu h2 {
+  margin: 0px 0 2px 0;
+  _margin: 8px 0 2px 0;
+}
+
+#menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#menu ul li a {
+  color: #000000;
+  text-decoration: none;
+  display: block;
+  padding: 2px 5px 2px 12px;
+  background-color: #FFE3B9;
+  margin: 2px 0 2px 0;
+  _height: 20px;
+}
+
+#menu ul li a:hover {
+  background-color: #FFC773;
+}
+
+#footer {
+  background-color: #E7E8EA;
+  text-align: center;
+  padding: 10px;
+}
+
+#footer span {
+  font-size: 8pt;
+}
+
+#page p {
+  margin: 6px 0 6px 0;
+  padding: 0 12px 0 8px;
+  text-align: justify;
+}

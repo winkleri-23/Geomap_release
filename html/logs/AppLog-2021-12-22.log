@@ -1,0 +1,120 @@
+[22. 12. 2021 0:56:43] (410 ms)  (cache)
+[22. 12. 2021 0:57:00] (71 ms) /.env/
+[22. 12. 2021 1:31:47] (71 ms)  (cache)
+[22. 12. 2021 1:35:53] (420 ms) /kontakty/ (cache)
+[22. 12. 2021 1:59:05] (91 ms) /wp-includes/
+[22. 12. 2021 2:27:25] (67 ms)  (cache)
+[22. 12. 2021 2:28:36] (94 ms) /google-sitemap.xml/google-sitemap.xml/
+[22. 12. 2021 4:03:08] (405 ms)  (cache)
+[22. 12. 2021 4:04:08] (22 ms)  (cache)
+[22. 12. 2021 5:41:55] (413 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 6:10:59] (115 ms) /apple-app-site-association/
+[22. 12. 2021 6:12:40] (73 ms) /.well-known/apple-app-site-association/
+[22. 12. 2021 7:32:35] (74 ms)  (cache)
+[22. 12. 2021 7:40:38] (52 ms)  (cache)
+[22. 12. 2021 7:47:31] (20 ms)  (cache)
+[22. 12. 2021 8:36:04] (471 ms)  (cache)
+[22. 12. 2021 8:36:17] (23 ms)  (cache)
+[22. 12. 2021 8:36:27] (93 ms) /reference/developeri/central-group-01.html/
+[22. 12. 2021 8:36:35] (136 ms) /reference/developeri/central-group-01.html/
+[22. 12. 2021 8:36:45] (108 ms) /reference/developeri/central-group-02.html/
+[22. 12. 2021 8:36:52] (102 ms) /reference/developeri/central-group-02.html/
+[22. 12. 2021 8:37:02] (159 ms) /reference/developeri/central-group-03.html/
+[22. 12. 2021 8:37:10] (126 ms) /reference/developeri/central-group-03.html/
+[22. 12. 2021 8:37:34] (118 ms) /reference/developeri/central-group-04.html/
+[22. 12. 2021 8:37:50] (93 ms) /reference/developeri/central-group-04.html/
+[22. 12. 2021 8:38:15] (103 ms) /reference/developeri/central-group-05.html/
+[22. 12. 2021 8:38:29] (107 ms) /reference/developeri/central-group-05.html/
+[22. 12. 2021 8:38:38] (227 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 8:38:48] (95 ms) /reference/developeri/ecm-01.html/
+[22. 12. 2021 8:39:01] (152 ms) /reference/developeri/ecm-01.html/
+[22. 12. 2021 8:39:21] (138 ms) /reference/developeri/orco-01.html/
+[22. 12. 2021 8:39:48] (103 ms) /reference/developeri/orco-01.html/
+[22. 12. 2021 8:40:16] (138 ms) /reference/katastr-nemovitosti/developri.html/
+[22. 12. 2021 8:40:26] (142 ms) /reference/katastr-nemovitosti/developri.html/
+[22. 12. 2021 8:40:36] (110 ms) /reference/katastr-nemovitosti/individualni.html/
+[22. 12. 2021 8:40:44] (90 ms) /reference/katastr-nemovitosti/individualni.html/
+[22. 12. 2021 8:40:55] (151 ms) /reference/katastr-nemovitosti/stat.html/
+[22. 12. 2021 8:41:04] (105 ms) /reference/katastr-nemovitosti/stat.html/
+[22. 12. 2021 8:41:18] (147 ms) /reference/ostatni/plany.html/
+[22. 12. 2021 8:41:35] (147 ms) /reference/ostatni/plany.html/
+[22. 12. 2021 8:42:00] (151 ms) /reference/ostatni/prohlaseni.html/
+[22. 12. 2021 8:42:18] (166 ms) /reference/ostatni/prohlaseni.html/
+[22. 12. 2021 8:42:47] (112 ms) /reference/ostatni/sledovani.html/
+[22. 12. 2021 8:43:09] (121 ms) /reference/ostatni/sledovani.html/
+[22. 12. 2021 8:43:35] (107 ms) /reference/ostatni/zamerovani-a-vyhotovovani-stavebnich-planu-01.html/
+[22. 12. 2021 8:43:57] (102 ms) /reference/ostatni/zamerovani-a-vyhotovovani-stavebnich-planu-01.html/
+[22. 12. 2021 8:44:17] (107 ms) /reference/ostatni/zamerovani-a-vyhotovovani-stavebnich-planu-02.html/
+[22. 12. 2021 8:44:36] (102 ms) /reference/ostatni/zamerovani-a-vyhotovovani-stavebnich-planu-02.html/
+[22. 12. 2021 8:44:52] (131 ms) /reference/stavebnictvi/gas-mont-01.html/
+[22. 12. 2021 8:45:11] (148 ms) /reference/stavebnictvi/gas-mont-01.html/
+[22. 12. 2021 8:45:26] (129 ms) /reference/stavebnictvi/jlt-stavebni-spolecnost-01.html/
+[22. 12. 2021 8:45:36] (133 ms) /reference/stavebnictvi/jlt-stavebni-spolecnost-01.html/
+[22. 12. 2021 8:45:51] (116 ms) /reference/stavebnictvi/jlt.html/
+[22. 12. 2021 8:46:02] (101 ms) /reference/stavebnictvi/jlt.html/
+[22. 12. 2021 8:46:13] (92 ms) /reference/stavebnictvi/prumstav-01.html/
+[22. 12. 2021 8:46:24] (139 ms) /reference/stavebnictvi/prumstav-01.html/
+[22. 12. 2021 8:46:36] (117 ms) /reference/stavebnictvi/prumstav-02.html/
+[22. 12. 2021 8:46:45] (118 ms) /reference/stavebnictvi/prumstav-02.html/
+[22. 12. 2021 8:46:58] (101 ms) /reference/stavebnictvi/prumstav-03.html/
+[22. 12. 2021 8:47:06] (132 ms) /reference/stavebnictvi/prumstav-03.html/
+[22. 12. 2021 8:47:18] (166 ms) /reference/stavebnictvi/prumstav.html/
+[22. 12. 2021 8:47:33] (125 ms) /reference/stavebnictvi/prumstav.html/
+[22. 12. 2021 8:48:02] (145 ms) /reference/stavebnictvi/psj-holding-01.html/
+[22. 12. 2021 8:48:23] (109 ms) /reference/stavebnictvi/psj-holding-01.html/
+[22. 12. 2021 8:48:34] (106 ms) /reference/stavebnictvi/sm-praha-01.html/
+[22. 12. 2021 8:48:43] (94 ms) /reference/stavebnictvi/sm-praha-01.html/
+[22. 12. 2021 8:48:53] (112 ms) /reference/stavebnictvi/sm.html/
+[22. 12. 2021 8:49:01] (92 ms) /reference/stavebnictvi/sm.html/
+[22. 12. 2021 8:49:11] (127 ms) /reference/stavebnictvi/subtera.html/
+[22. 12. 2021 8:49:19] (149 ms) /reference/stavebnictvi/subtera.html/
+[22. 12. 2021 8:49:31] (98 ms) /reference/stavebnictvi/subterra-01.html/
+[22. 12. 2021 9:27:10] (398 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[22. 12. 2021 9:27:34] (223 ms) /kontakty/
+[22. 12. 2021 9:27:44] (194 ms) /pro-stavebni-firmy/
+[22. 12. 2021 9:27:51] (272 ms) /pro-verejnost/
+[22. 12. 2021 9:28:27] (165 ms) /pro-projektanty/
+[22. 12. 2021 9:29:01] (208 ms) /aktuality/
+[22. 12. 2021 9:29:21] (217 ms) /pro-developery/
+[22. 12. 2021 9:39:15] (79 ms)  (cache)
+[22. 12. 2021 10:22:11] (542 ms) /pro-developery/ (cache)
+[22. 12. 2021 10:54:11] (464 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 10:54:26] (216 ms) /pro-developery/
+[22. 12. 2021 10:55:06] (228 ms) /kontakty/
+[22. 12. 2021 10:55:16] (126 ms) /pro-developery/
+[22. 12. 2021 10:55:18] (129 ms) /pro-verejnost/
+[22. 12. 2021 11:35:36] (66 ms)  (cache)
+[22. 12. 2021 11:35:36] (15 ms)  (cache)
+[22. 12. 2021 11:53:53] (61 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[22. 12. 2021 11:58:36] (90 ms) /reference/ostatni/zamerovani-a-vyhotovovani-stavebnich-planu-02.html/
+[22. 12. 2021 12:17:11] (436 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 12:20:23] (482 ms)  (cache)
+[22. 12. 2021 13:10:01] (410 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 13:10:29] (138 ms) /pro-verejnost/
+[22. 12. 2021 13:12:54] (106 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[22. 12. 2021 13:15:37] (190 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 13:30:54] (449 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 13:52:45] (447 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 14:13:50] (93 ms)  (cache)
+[22. 12. 2021 14:18:11] (115 ms) /.env/
+[22. 12. 2021 14:35:54] (400 ms) /kontakty/ (cache)
+[22. 12. 2021 14:36:38] (252 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 15:16:23] (86 ms)  (cache)
+[22. 12. 2021 15:17:07] (276 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[22. 12. 2021 16:01:13] (813 ms)  (cache)
+[22. 12. 2021 16:29:38] (79 ms)  (cache)
+[22. 12. 2021 16:46:11] (122 ms) /www.geomap.cz/3.php/
+[22. 12. 2021 17:19:11] (328 ms) /wp-admin/css/
+[22. 12. 2021 17:20:06] (157 ms) /.well-known/
+[22. 12. 2021 17:21:07] (121 ms) /sites/default/files/
+[22. 12. 2021 17:22:06] (493 ms) /admin/controller/extension/extension/
+[22. 12. 2021 17:53:38] (477 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 17:59:48] (130 ms) /wp-login.php/
+[22. 12. 2021 18:05:21] (60 ms)  (cache)
+[22. 12. 2021 19:11:47] (395 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[22. 12. 2021 20:13:51] (398 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 20:41:46] (399 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 21:09:16] (436 ms) /pro-projektanty/ (cache)
+[22. 12. 2021 21:55:50] (526 ms) /pro-verejnost/ (cache)
+[22. 12. 2021 22:52:37] (392 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[22. 12. 2021 23:25:35] (83 ms) /.env/

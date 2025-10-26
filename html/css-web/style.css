@@ -1,0 +1,191 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size:0.8em;
+}
+div,ul,li {
+    //border:1px dotted red;
+}
+a {
+    color:#a49c4e;
+    border-bottom:1px dotted #a49c4e; 
+}
+ul.nav li a {
+    border-bottom:0px;
+    font-size:1.2em;
+    text-transform:lowercase;
+}
+div#rightCol p strong {
+   color:#a49c4e;
+}
+ul.nav li a.active, ul.nav li a:hover {
+    font-weight:bold;
+    color:#a49c4e;
+}
+ul.nav li#kontakt {
+    margin-top:80px;
+}
+div#rightCol p {
+    padding-left:15px;
+}
+
+nav.navbar {
+    text-align:center;
+}
+a.navbar-brand {
+    margin-left:auto;
+    margin-right:auto;
+    border-bottom:0px;
+}
+a.navbar-brand img {
+    width:100%;
+}
+span.img-float-left img {
+    float:left !important;
+    margin: 0px 20px 20px 0px;
+}
+span.img-float-right img {
+    float:right !important;
+    margin: 0px 0px 20px 20px;
+}
+.hilite {
+    font-weight:bold;
+    color: #686d1e !important;
+}
+div#mainC {
+    background-image:url("/assets/homepage-lg.png");
+    background-position: top center;
+    background-repeat:no-repeat;
+}   
+body#pro-verejnost div#mainC {
+    background-image:url("/assets/verejnost-lg.png");
+}
+body#pro-projektanty div#mainC {
+    background-image:url("/assets/projektanti-lg.png");
+}
+body#pro-stavebni-firmy div#mainC {
+    background-image:url("/assets/stavebnici-lg.png");
+}
+body#pro-developery div#mainC {
+    background-image:url("/assets/developeri-lg.png");
+}
+div#leftCol {
+    display:flex;
+    align-items:stretch;
+}
+div#leftCol a:hover {
+    font-weight:bold;
+    border:none;
+    color:#a49c4e;
+    text-decoration:none;
+}
+div#leftCol div {
+    margin-top:440px;
+    border-right:2px dotted silver;
+    padding-right:2em;
+}
+.h1, h1 {
+    font-size: 1.8rem !important;
+}
+h1,h4 {
+    color:#a49c4e;
+}
+h4 {
+    font-size:19px;
+}
+.css-project-box {
+    margin-bottom:2em;
+    /*background-color:silver;*/
+}
+.css-project-box img {
+    width:100%;
+    max-width:100%;
+}
+div#leftCol h3 {
+    color:#a49c4e;
+    text-align:right;
+    font-size:1.5em;
+}
+div#leftCol p {
+    text-align:right;
+}
+div#rightCol {
+    border-left:2px dotted silver;z
+}
+div#centerCol {
+    padding:0px 3em;
+}
+div#centerCol h1 {
+    text-transform:uppercase;
+    margin-bottom:2.9rem; 
+}
+@media only screen and (max-width: 1200px) {
+    div#mainC {
+        //border:1px dotted blue !important;
+        background-image:url("/assets/homepage-md.png");
+    }
+    body#pro-verejnost div#mainC {
+        background-image:url("/assets/verejnost-md.png");
+    }
+    body#pro-projektanty div#mainC {
+        background-image:url("/assets/projektanti-md.png");
+    }
+    body#pro-stavebni-firmy div#mainC {
+        background-image:url("/assets/stavebnici-md.png");
+    }
+    body#pro-developery div#mainC {
+        background-image:url("/assets/developeri-md.png");
+    }
+    
+    div#leftCol div  {
+        margin-top:400px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    div#mainC {
+        //border:1px dotted blue !important;
+        //background-image:none;
+        background-image:url("/assets/homepage-sm.png");
+        background-position: -20px 120px;
+        background-size:50%;
+    }
+    body#pro-projektanty div#mainC {
+        background-image:url("/assets/projektanti-sm.png");
+    }
+    body#pro-verejnost div#mainC {
+        background-image:url("/assets/verejnost-sm.png");
+    }
+    body#pro-projektanty div#mainC {
+        background-image:url("/assets/projektanti-sm.png");
+    }
+    body#pro-stavebni-firmy div#mainC {
+        background-image:url("/assets/stavebnici-sm.png");
+    }
+    body#pro-developery div#mainC {
+        background-image:url("/assets/developeri-sm.png");
+    }
+    div#leftCol div  {
+          margin-top:0px;
+          border-right:0px;
+          border-bottom:2px dotted silver;
+          margin-bottom:15px;
+    }
+    a.navbar-brand img {
+       width:80%;
+    }
+    div#rightCol {
+        //width:50%;
+    }
+    div#leftCol p {
+        text-align:left;
+    }
+    div#leftCol h3 {
+        text-align:left;
+    }
+}
+@media only screen and (max-width: 550px) {
+    div#mainC {
+        background-size:70%;
+    }
+}
+

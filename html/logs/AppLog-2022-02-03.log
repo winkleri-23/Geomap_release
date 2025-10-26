@@ -1,0 +1,142 @@
+[03. 02. 2022 0:00:16] (91 ms) /_profiler/phpinfo/
+[03. 02. 2022 0:00:19] (75 ms) /phpinfo.php/
+[03. 02. 2022 0:00:20] (72 ms) /phpinfo/
+[03. 02. 2022 0:00:22] (93 ms) /aws.yml/
+[03. 02. 2022 0:00:24] (73 ms) /.env/
+[03. 02. 2022 0:00:26] (99 ms) /.env.bak/
+[03. 02. 2022 0:00:29] (75 ms) /info.php/
+[03. 02. 2022 0:00:31] (73 ms) /laravel/.env/
+[03. 02. 2022 0:00:33] (76 ms) /local/.env/
+[03. 02. 2022 0:00:34] (102 ms) /cgi-bin/.env/
+[03. 02. 2022 0:00:35] (73 ms) /backend/.env/
+[03. 02. 2022 0:00:37] (77 ms) /application/config/sms_settings.php/
+[03. 02. 2022 0:00:38] (127 ms) /application/config/s3.php/
+[03. 02. 2022 0:00:39] (71 ms) /protected/.env/
+[03. 02. 2022 0:00:40] (131 ms) /database/.env/
+[03. 02. 2022 0:00:42] (131 ms) /public/.env/
+[03. 02. 2022 0:00:43] (95 ms) /app/config/.env/
+[03. 02. 2022 0:00:44] (82 ms) /.aws/credentials/
+[03. 02. 2022 0:00:45] (184 ms)  (cache)
+[03. 02. 2022 0:00:47] (100 ms) /config/aws.yml/
+[03. 02. 2022 0:00:48] (16 ms)  (cache)
+[03. 02. 2022 0:14:05] (473 ms)  (cache)
+[03. 02. 2022 0:47:07] (75 ms)  (cache)
+[03. 02. 2022 0:47:09] (431 ms) /kontakty/ (cache)
+[03. 02. 2022 0:47:11] (259 ms) /aktuality/
+[03. 02. 2022 0:47:13] (184 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[03. 02. 2022 0:47:16] (314 ms) /pro-developery/ (cache)
+[03. 02. 2022 0:47:18] (281 ms) /pro-projektanty/ (cache)
+[03. 02. 2022 0:47:20] (352 ms) /pro-stavebni-firmy/ (cache)
+[03. 02. 2022 0:47:22] (287 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 1:02:14] (407 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 1:24:52] (66 ms) /kontakty/ (cache)
+[03. 02. 2022 2:06:14] (99 ms)  (cache)
+[03. 02. 2022 3:00:08] (82 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 3:07:59] (61 ms)  (cache)
+[03. 02. 2022 3:08:54] (16 ms)  (cache)
+[03. 02. 2022 4:26:22] (434 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 6:25:55] (491 ms)  (cache)
+[03. 02. 2022 6:26:07] (242 ms) /kontakty/ (cache)
+[03. 02. 2022 6:50:59] (69 ms) /kontakty/ (cache)
+[03. 02. 2022 6:52:10] (23 ms) /kontakty/ (cache)
+[03. 02. 2022 7:09:02] (279 ms) /aktuality/prodavame-vyrazene-pristroje-totalni-stanice-trimble-5600-nivelacni-pristroj-ni-/
+[03. 02. 2022 7:12:45] (177 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[03. 02. 2022 7:16:55] (66 ms)  (cache)
+[03. 02. 2022 7:16:55] (16 ms)  (cache)
+[03. 02. 2022 7:16:55] (16 ms)  (cache)
+[03. 02. 2022 7:16:55] (19 ms)  (cache)
+[03. 02. 2022 7:38:56] (63 ms)  (cache)
+[03. 02. 2022 7:40:47] (25 ms)  (cache)
+[03. 02. 2022 7:44:52] (481 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 7:53:02] (420 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 8:01:47] (462 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 8:02:18] (181 ms) /kontakty/
+[03. 02. 2022 8:08:10] (524 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 8:08:34] (111 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[03. 02. 2022 8:09:59] (243 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 8:25:39] (444 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)
+[03. 02. 2022 9:00:11] (501 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 9:21:22] (426 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 9:34:07] (423 ms)  (cache)
+[03. 02. 2022 9:34:11] (175 ms) /pro-verejnost/
+[03. 02. 2022 9:35:29] (180 ms) /pro-projektanty/
+[03. 02. 2022 9:36:10] (195 ms) /pro-stavebni-firmy/
+[03. 02. 2022 9:36:30] (195 ms) /pro-developery/
+[03. 02. 2022 9:37:56] (20 ms)  (cache)
+[03. 02. 2022 9:37:58] (248 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 9:38:34] (19 ms)  (cache)
+[03. 02. 2022 9:38:34] (24 ms)  (cache)
+[03. 02. 2022 10:06:49] (463 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 10:42:13] (510 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 10:55:27] (85 ms)  (cache)
+[03. 02. 2022 11:19:14] (614 ms) /pro-projektanty/ (cache)
+[03. 02. 2022 11:58:45] (437 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 12:00:09] (164 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[03. 02. 2022 12:00:39] (193 ms) /kontakty/
+[03. 02. 2022 12:00:51] (198 ms) /pro-stavebni-firmy/
+[03. 02. 2022 12:01:00] (166 ms) /pro-verejnost/
+[03. 02. 2022 12:01:45] (261 ms) /pro-projektanty/
+[03. 02. 2022 12:02:28] (184 ms) /aktuality/
+[03. 02. 2022 12:02:52] (237 ms) /pro-developery/
+[03. 02. 2022 12:14:58] (380 ms) /pro-developery/ (cache)
+[03. 02. 2022 12:44:02] (477 ms)  (cache)
+[03. 02. 2022 12:59:05] (61 ms)  (cache)
+[03. 02. 2022 13:25:31] (525 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 13:26:02] (224 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 14:10:27] (74 ms)  (cache)
+[03. 02. 2022 14:10:28] (17 ms)  (cache)
+[03. 02. 2022 14:10:29] (443 ms) /kontakty/ (cache)
+[03. 02. 2022 14:10:29] (264 ms) /aktuality/
+[03. 02. 2022 14:10:30] (237 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 14:10:30] (19 ms) /pro-developery/ (cache)
+[03. 02. 2022 14:10:31] (257 ms) /pro-projektanty/ (cache)
+[03. 02. 2022 14:10:32] (393 ms) /pro-stavebni-firmy/ (cache)
+[03. 02. 2022 14:10:32] (22 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[03. 02. 2022 14:18:57] (66 ms)  (cache)
+[03. 02. 2022 14:30:31] (484 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 14:37:59] (494 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 14:54:58] (57 ms)  (cache)
+[03. 02. 2022 14:54:58] (18 ms) /kontakty/ (cache)
+[03. 02. 2022 15:29:40] (457 ms) /kontakty/ (cache)
+[03. 02. 2022 15:29:41] (147 ms) /kontakty/
+[03. 02. 2022 15:29:43] (129 ms) /kontakty/
+[03. 02. 2022 15:34:25] (419 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 15:34:32] (181 ms) /kontakty/
+[03. 02. 2022 15:34:38] (148 ms) /pro-verejnost/
+[03. 02. 2022 15:44:11] (358 ms) /pro-verejnost/
+[03. 02. 2022 15:52:38] (70 ms)  (cache)
+[03. 02. 2022 15:52:40] (412 ms) /aktuality/
+[03. 02. 2022 15:52:41] (17 ms) /kontakty/ (cache)
+[03. 02. 2022 15:52:42] (27 ms) /pro-developery/ (cache)
+[03. 02. 2022 15:52:43] (26 ms) /pro-projektanty/ (cache)
+[03. 02. 2022 15:52:44] (17 ms) /pro-stavebni-firmy/ (cache)
+[03. 02. 2022 15:52:45] (16 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 15:52:46] (22 ms)  (cache)
+[03. 02. 2022 15:52:47] (267 ms) /aktuality/
+[03. 02. 2022 15:52:48] (15 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[03. 02. 2022 15:52:48] (23 ms) /pro-developery/ (cache)
+[03. 02. 2022 15:52:49] (15 ms) /pro-stavebni-firmy/ (cache)
+[03. 02. 2022 15:52:50] (42 ms) /pro-projektanty/ (cache)
+[03. 02. 2022 15:52:51] (21 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 15:52:52] (21 ms) /kontakty/ (cache)
+[03. 02. 2022 16:12:01] (150 ms) /humans.txt/
+[03. 02. 2022 16:12:02] (129 ms) /ads.txt/
+[03. 02. 2022 16:12:03] (180 ms)  (cache)
+[03. 02. 2022 16:41:26] (462 ms) /kontakty/ (cache)
+[03. 02. 2022 16:41:40] (258 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 17:34:42] (407 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 17:57:35] (405 ms) /kontakty/ (cache)
+[03. 02. 2022 17:57:46] (223 ms) /pro-verejnost/
+[03. 02. 2022 17:57:58] (176 ms) /kontakty/
+[03. 02. 2022 18:14:47] (409 ms) /kontakty/ (cache)
+[03. 02. 2022 18:15:07] (169 ms) /kontakty/
+[03. 02. 2022 18:59:05] (296 ms) /feed/
+[03. 02. 2022 19:15:04] (573 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 19:18:56] (433 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 19:39:29] (465 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 19:39:43] (202 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 19:43:11] (22 ms)  (cache)
+[03. 02. 2022 19:46:38] (416 ms) /pro-verejnost/ (cache)
+[03. 02. 2022 20:10:35] (91 ms) /.env/
+[03. 02. 2022 22:09:01] (553 ms) /kontakty/ (cache)
+[03. 02. 2022 22:57:12] (316 ms) /aktuality/nova-stavba-v-centru-prahy/ (cache)

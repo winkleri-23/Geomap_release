@@ -1,0 +1,91 @@
+[05. 08. 2022 0:55:54] (572 ms)  (cache)
+[05. 08. 2022 0:56:28] (16 ms)  (cache)
+[05. 08. 2022 1:17:17] (67 ms)  (cache)
+[05. 08. 2022 1:17:29] (135 ms) /.well-known/apple-app-site-association/
+[05. 08. 2022 1:17:29] (85 ms) /.well-known/assetlinks.json/
+[05. 08. 2022 1:17:36] (139 ms) /.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200/
+[05. 08. 2022 1:17:36] (99 ms) /.well-known/apple-app-site-association/
+[05. 08. 2022 1:17:36] (75 ms) /.well-known/assetlinks.json/
+[05. 08. 2022 1:17:36] (64 ms) /.well-known/gpc.json/
+[05. 08. 2022 1:17:36] (82 ms) /.well-known/security.txt/
+[05. 08. 2022 1:17:37] (65 ms) /.well-known/change-password/
+[05. 08. 2022 1:17:49] (13 ms)  (cache)
+[05. 08. 2022 1:18:07] (23 ms)  (cache)
+[05. 08. 2022 2:20:09] (59 ms)  (cache)
+[05. 08. 2022 4:39:09] (497 ms)  (cache)
+[05. 08. 2022 4:39:54] (23 ms)  (cache)
+[05. 08. 2022 5:48:06] (71 ms)  (cache)
+[05. 08. 2022 5:48:07] (24 ms)  (cache)
+[05. 08. 2022 7:08:36] (61 ms)  (cache)
+[05. 08. 2022 7:16:06] (58 ms)  (cache)
+[05. 08. 2022 7:16:37] (22 ms)  (cache)
+[05. 08. 2022 7:17:27] (11 ms)  (cache)
+[05. 08. 2022 7:25:38] (62 ms)  (cache)
+[05. 08. 2022 7:47:36] (321 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/ (cache)
+[05. 08. 2022 8:36:24] (611 ms) /kontakty/ (cache)
+[05. 08. 2022 8:44:43] (417 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 8:49:57] (361 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 9:09:23] (443 ms)  (cache)
+[05. 08. 2022 9:20:56] (490 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 9:22:27] (12 ms)  (cache)
+[05. 08. 2022 9:22:28] (275 ms) /kontakty/ (cache)
+[05. 08. 2022 9:22:28] (24 ms) /kontakty/ (cache)
+[05. 08. 2022 9:38:53] (400 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 9:49:39] (76 ms) /sitemap/
+[05. 08. 2022 9:49:43] (72 ms) /sitemap/
+[05. 08. 2022 9:49:46] (79 ms) /sitemap/
+[05. 08. 2022 9:49:50] (83 ms) /sitemap.txt/
+[05. 08. 2022 9:49:53] (65 ms) /sitemap.txt/
+[05. 08. 2022 9:49:57] (98 ms) /sitemap.txt/
+[05. 08. 2022 10:18:01] (572 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 10:19:36] (240 ms) /kontakty/ (cache)
+[05. 08. 2022 10:44:34] (557 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 11:07:22] (529 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 11:07:25] (240 ms) /kontakty/
+[05. 08. 2022 11:07:43] (163 ms) /kontakty/
+[05. 08. 2022 11:07:46] (182 ms) /pro-verejnost/
+[05. 08. 2022 11:07:50] (135 ms) /pro-verejnost/
+[05. 08. 2022 11:19:49] (65 ms)  (cache)
+[05. 08. 2022 11:19:49] (24 ms) /kontakty/ (cache)
+[05. 08. 2022 11:19:49] (321 ms) /aktuality/
+[05. 08. 2022 11:19:49] (148 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[05. 08. 2022 11:19:50] (227 ms) /pro-developery/
+[05. 08. 2022 11:19:50] (193 ms) /pro-stavebni-firmy/
+[05. 08. 2022 11:19:50] (188 ms) /pro-projektanty/
+[05. 08. 2022 11:19:50] (205 ms) /pro-verejnost/
+[05. 08. 2022 12:02:43] (504 ms)  (cache)
+[05. 08. 2022 12:05:07] (330 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 13:05:11] (514 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 13:09:17] (362 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 13:11:37] (251 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 13:11:38] (226 ms) /kontakty/
+[05. 08. 2022 13:14:43] (172 ms) /kontakty/ (cache)
+[05. 08. 2022 13:39:27] (446 ms) /kontakty/ (cache)
+[05. 08. 2022 13:40:16] (16 ms)  (cache)
+[05. 08. 2022 13:57:50] (293 ms) /reference/stavebnictvi/prumstav-02.html/
+[05. 08. 2022 14:39:01] (65 ms) /kontakty/ (cache)
+[05. 08. 2022 14:41:22] (20 ms)  (cache)
+[05. 08. 2022 14:57:20] (435 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 15:22:28] (66 ms)  (cache)
+[05. 08. 2022 16:17:51] (518 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 16:20:03] (16 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 17:09:03] (626 ms) /pro-projektanty/ (cache)
+[05. 08. 2022 17:54:00] (459 ms) /pro-verejnost/ (cache)
+[05. 08. 2022 17:56:25] (430 ms) /pro-verejnost/
+[05. 08. 2022 17:56:39] (293 ms) /kontakty/
+[05. 08. 2022 17:56:44] (156 ms) /pro-verejnost/
+[05. 08. 2022 18:24:17] (515 ms)  (cache)
+[05. 08. 2022 19:25:32] (59 ms)  (cache)
+[05. 08. 2022 19:38:43] (97 ms) /wp-login.php/
+[05. 08. 2022 20:28:40] (504 ms) /kontakty/ (cache)
+[05. 08. 2022 22:53:09] (427 ms)  (cache)
+[05. 08. 2022 22:53:10] (233 ms) /kontakty/ (cache)
+[05. 08. 2022 22:53:10] (216 ms) /pro-verejnost/
+[05. 08. 2022 22:53:14] (212 ms) /kontakty/
+[05. 08. 2022 22:53:20] (183 ms) /aktuality/hledame-geodeta-pro-prace-v-inzenyrske-geodezii/
+[05. 08. 2022 22:53:46] (267 ms) /pro-developery/
+[05. 08. 2022 22:53:55] (238 ms) /pro-stavebni-firmy/
+[05. 08. 2022 22:54:00] (270 ms) /pro-projektanty/
+[05. 08. 2022 22:54:04] (199 ms) /pro-verejnost/
+[05. 08. 2022 22:54:22] (180 ms) /kontakty/
+[05. 08. 2022 23:21:22] (64 ms) /kontakty/ (cache)

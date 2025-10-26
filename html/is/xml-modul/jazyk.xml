@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul jazykove_zavisle="0" publikovatelne="1" nazev="jazyk" editovatelne="1" skupina_modulu="system" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="cis__jazyk" alias="CJA"/>
+		<id_sloupec nazev="id_jazyk"/>
+		<nazev_sloupec nazev="nazev_jazyk"/>
+	</databaze>
+	<obecne_informace>
+		<popisek>modul-language-title</popisek> 
+		<napoveda>modul-language-help</napoveda>
+		<zaznamu_na_stranku>999</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/jazyk/</hlavicka>
+	</hlavicka_seznam>
+	<razeni_seznam>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_jazyk"/>
+		<razeni smer_razeni="ASC" popisek="general-id" nazev="id_jazyk"/>
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny" rezim="admin">CJA.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="language-prefilter-admin" nazev="administrace" rezim="admin">CJA.je_pro_administraci_jazyk = 1 AND CJA.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="language-prefilter-presentation" nazev="prezentace" rezim="admin">CJA.je_pro_prezentaci_jazyk = 1 AND CJA.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-all" nazev="vsechny" rezim="prezentace">CJA.je_aktivni = 1</predfiltr>
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="0"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+		<role rezim="prezentace"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_jazyk" editovatelne="0" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_jazyk"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="kod_jazyk" editovatelne="0" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+					<popisek>general-code</popisek>
+					<databaze>
+						<nazev_sloupec nazev="kod_jazyk"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="je_pro_administraci_jazyk" editovatelne="0" skryte="0" datovy_typ="logicky_stav">
+					<popisek>general-for-administration</popisek>
+					<databaze>
+						<nazev_sloupec nazev="je_pro_administraci_jazyk"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="je_pro_prezentaci_jazyk" editovatelne="0" skryte="0" datovy_typ="logicky_stav">
+					<popisek>general-pro-prezentation</popisek>
+					<databaze>
+						<nazev_sloupec nazev="je_pro_prezentaci_jazyk"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

@@ -1,0 +1,18 @@
+#zahlavi {
+	width: expression(document.body.clientWidth - 22);
+}
+
+#obsah {
+	top: 109px;
+	height: expression(document.body.clientHeight - 162);
+	width: expression(document.body.clientWidth - 172);
+}
+
+#navigace {
+	top: 119px;
+}
+
+#zapati {
+	top: expression(document.body.clientHeight - 42);
+	width: expression(document.body.clientWidth - 22);
+}

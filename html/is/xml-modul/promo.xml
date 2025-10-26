@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul  skupina_modulu="content"  jazykove_zavisle="0" publikovatelne="1" nazev="promo" editovatelne="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="tab__promo" alias="TPR"/>
+		<id_sloupec nazev="id_promo"/>
+		<nazev_sloupec nazev="nazev_promo"/>
+		<nazev_pro_uri_sloupec nazev="nazev_pro_uri_promo"/>
+	</databaze>
+	<obecne_informace>
+		<popisek>modul-promotion-title</popisek>
+		<napoveda>modul-promotion-help</napoveda>
+		<zaznamu_na_stranku>999</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/promo/</hlavicka>
+	</hlavicka_seznam>
+	<nadrizena_informace_seznam>
+		<nadrizena_informace modul="stranka">TST.id_stranka IN (SELECT id_stranka FROM vaz__stranka__promo WHERE id_promo = %id_zaznam%)</nadrizena_informace>
+	</nadrizena_informace_seznam>
+	<razeni_seznam>
+	<razeni smer_razeni="DESC" popisek="general-id" nazev="id_promo"/>		
+		<razeni smer_razeni="ASC" popisek="general-priority" nazev="poradi_promo"/>
+		<razeni smer_razeni="ASC" popisek="general-number-of-views" nazev="pocet_zobrazeni_promo"/>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_promo"/>
+		
+
+		
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny">TPR.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="promotion-prefilter-published" nazev="publikovane">TPR.je_publikovano_promo = 1 AND TPR.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="promotion-prefilter-unpublished" nazev="nepublikovane">TPR.je_publikovano_promo = 0 AND TPR.je_aktivni = 1</predfiltr>		
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-delete" nazev="smazat" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-insert" nazev="vlozit" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-new-post" nazev="editace" rezim="admin" globalni="1" zobrazeno="1"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+		<role rezim="prezentace"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<!--<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_jazyk" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-language</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_jazyk"/>
+					</databaze>
+					<ciselnik typ="jednoduchy">
+						<tabulka nazev="cis__jazyk" alias="CJA"/>
+						<id_sloupec nazev="id_jazyk"/>
+						<nazev_sloupec nazev="nazev_jazyk"/>
+						<sql>
+							SELECT
+								id_jazyk,
+								nazev_jazyk,
+								je_aktivni,
+								je_systemovy
+							FROM cis__jazyk
+							WHERE
+								je_aktivni = 1
+								AND je_pro_prezentaci_jazyk = 1
+						</sql>
+					</ciselnik>
+				</polozka>-->
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_promo" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_promo"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="pocet_zobrazeni_promo" editovatelne="0" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+					<popisek>general-number-of-views</popisek>
+					<databaze>
+						<nazev_sloupec nazev="pocet_zobrazeni_promo"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="poradi_promo" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+					<popisek>general-priority</popisek>
+					<databaze>
+						<nazev_sloupec nazev="poradi_promo"/>
+					</databaze>
+				</polozka>
+				<!--<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_typ_promo" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-type</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_typ_promo"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" preklad="1">
+						<tabulka nazev="cis__typ_promo" alias="CTYPR"/>
+						<id_sloupec nazev="id_typ_promo"/>
+						<nazev_sloupec nazev="nazev_typ_promo"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="url_promo" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+					<popisek>general-url</popisek>
+					<databaze>
+						<nazev_sloupec nazev="url_promo"/>
+					</databaze>
+				</polozka>-->
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="je_publikovano_promo" editovatelne="1" skryte="0" datovy_typ="logicky_stav">
+					<popisek>general-published</popisek>
+					<databaze>
+						<nazev_sloupec nazev="je_publikovano_promo"/>
+					</databaze>
+				</polozka>
+				
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_soubor_obrazek_promo" editovatelne="1" skryte="0" datovy_typ="soubor">
+					<popisek>general-image</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_soubor_obrazek_promo" alias="obrazek"/>
+					</databaze>
+					<velikost_obrazek_seznam>
+                        <velikost_obrazek popisek="general-50" nazev="general-50" sirka_nahled="50" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-100" nazev="general-100" sirka_nahled="100" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-150" nazev="general-150" sirka_nahled="150" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-200" nazev="general-200" sirka_nahled="200" sirka_zvetsena="500"/>
+                        <velikost_obrazek popisek="general-250" nazev="general-250" sirka_nahled="250" sirka_zvetsena="600"/>
+                        <velikost_obrazek popisek="general-300" nazev="general-300" sirka_nahled="300" sirka_zvetsena="600"/>
+                        <velikost_obrazek popisek="general-350" nazev="general-350" sirka_nahled="350" sirka_zvetsena="600"/>
+                        <velikost_obrazek popisek="general-400" nazev="general-400" sirka_nahled="400" sirka_zvetsena="800"/>
+                        <velikost_obrazek popisek="general-600" nazev="general-600" sirka_nahled="600" sirka_zvetsena="800"/>
+                        <velikost_obrazek popisek="general-800" nazev="general-800" sirka_nahled="800" sirka_zvetsena="1200"/>
+                        <velikost_obrazek popisek="general-1000" nazev="general-1000" sirka_nahled="1000" sirka_zvetsena="1200"/>
+                    </velikost_obrazek_seznam>
+				</polozka>
+				
+<!--				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="anotace_promo" editovatelne="1" skryte="0" datovy_typ="dlouhy_text">
+					<popisek>general-annotation</popisek>
+					<databaze>
+						<nazev_sloupec nazev="anotace_promo"/>
+					</databaze>
+				</polozka>-->
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="text_promo" seznam="0">
+			<popisek>general-text</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="text_promo" editovatelne="1" skryte="0" datovy_typ="html">
+					<popisek>general-text</popisek>
+					<databaze>
+						<nazev_sloupec nazev="text_promo"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="stranka" seznam="1">
+			<popisek>general-page</popisek>
+			<databaze>
+				<tabulka nazev="vaz__stranka__promo" alias="VSTPR"/>
+				<id_sloupec nazev="id_stranka_promo"/>
+			</databaze>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_stranka" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-page</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_stranka"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="stranka">
+						<tabulka nazev="tab__stranka" alias="TST"/>
+						<id_sloupec nazev="id_stranka"/>
+						<nazev_sloupec nazev="nazev_stranka"/>
+						<sql>
+						SELECT
+							TST1.id_stranka,
+							CONCAT(
+								IFNULL(CONCAT(CJA.kod_jazyk,' / '),''),
+								IFNULL(CONCAT(TST10.nazev_stranka,' / '),''),
+								IFNULL(CONCAT(TST9.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST8.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST7.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST6.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST5.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST4.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST3.nazev_stranka,' / ') ,''),
+								IFNULL(CONCAT(TST2.nazev_stranka,' / ') ,''),
+								IFNULL(TST1.nazev_stranka,'')
+							) as nazev_stranka,
+							TST1.nazev_pro_uri_stranka,
+							TST1.je_aktivni,
+							TST1.je_systemovy
+						FROM
+							tab__stranka TST1
+							LEFT OUTER JOIN cis__jazyk CJA ON (CJA.id_jazyk = TST1.id_jazyk)
+							LEFT OUTER JOIN tab__stranka TST2  ON (TST1.id_stranka_nadrizena = TST2.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST3  ON (TST2.id_stranka_nadrizena = TST3.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST4  ON (TST3.id_stranka_nadrizena = TST4.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST5  ON (TST4.id_stranka_nadrizena = TST5.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST6  ON (TST5.id_stranka_nadrizena = TST6.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST7  ON (TST6.id_stranka_nadrizena = TST7.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST8  ON (TST7.id_stranka_nadrizena = TST8.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST9  ON (TST8.id_stranka_nadrizena = TST9.id_stranka)
+							LEFT OUTER JOIN tab__stranka TST10 ON (TST9.id_stranka_nadrizena = TST10.id_stranka)
+						WHERE
+							TST1.je_aktivni = 1
+						ORDER BY
+							TST1.id_jazyk, TST1.razeni_stranka
+						</sql>
+					</ciselnik>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="systemove_informace" seznam="0">
+			<popisek>general-system-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-insert</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-insert-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_vlozeno"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-edit</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_zmena"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-date-of-change</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_zmena"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

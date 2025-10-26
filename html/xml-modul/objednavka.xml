@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul ico="fa-bug" nazev="objednavka" editovatelne="1" publikovatelne="0" skupina_modulu="range" jazykove_zavisle="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/DefiniceModul.xsd">
+    <databaze>
+        <tabulka alias="TOB" nazev="tab__objednavka" systeminfo="1"/>
+        <id_sloupec nazev="id_objednavka"/>
+        <nazev_sloupec nazev="nazev_objednavka"/>
+    </databaze>
+    <obecne_informace>
+        <popisek>modul-order-title</popisek>
+        <napoveda>modul-order-help</napoveda>
+        <zaznamu_na_stranku>30</zaznamu_na_stranku>
+    </obecne_informace>
+    <hlavicka_seznam>
+        <hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/objednavka/</hlavicka>
+    </hlavicka_seznam>
+    <razeni_seznam>
+        <razeni nazev="id_objednavka" popisek="general-id" smer_razeni="DESC"/>
+        <razeni nazev="nazev_objednavka" popisek="general-title" smer_razeni="DESC"/>
+        <razeni nazev="id_stav_objednavka" popisek="general-status" smer_razeni="DESC"/>
+    </razeni_seznam>
+    <predfiltr_seznam>
+        <predfiltr nazev="vsechny" popisek="general-all" rezim="admin">TOB.je_aktivni = 1</predfiltr>
+        <predfiltr nazev="vsechny" popisek="general-all" rezim="prezentace">TOB.je_aktivni = 1 AND TOB.id_uzivatel IN (%id_uzivatel%)</predfiltr>
+        <predfiltr nazev="zadana" popisek="general-order-insert" rezim="admin">TOB.id_stav_objednavka = 1 AND TOB.je_aktivni = 1 </predfiltr>
+        <predfiltr nazev="vyrizena" popisek="general-order-void" rezim="admin">TOB.id_stav_objednavka = 2 AND TOB.je_aktivni = 1 </predfiltr>
+        <predfiltr nazev="stornova" popisek="general-order-cancel" rezim="admin">TOB.id_stav_objednavka = 3 AND TOB.je_aktivni = 1 </predfiltr>
+    </predfiltr_seznam>
+    <akce_seznam>
+        <akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+        <akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+        <akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="general-delete" nazev="smazat" rezim="admin" globalni="0" zobrazeno="1"/>
+        <akce popisek="obecne-aktualizace" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+        <akce popisek="obecne-vkladani" nazev="vlozit" rezim="admin" globalni="0" zobrazeno="0"/>
+        <akce popisek="general-new-post" nazev="editace" rezim="admin" globalni="1" zobrazeno="1"/>
+        <akce popisek="general-sent-order" nazev="odeslatpotvrzeni" rezim="admin" globalni="0" zobrazeno="1" javascript="odesliObjednavku('%id_zaznam%','%nazev_zaznam%',3,this); return false;" />
+        <akce popisek="general-confirm-order" nazev="odeslat" rezim="admin" globalni="0" zobrazeno="1" javascript="odesliObjednavku('%id_zaznam%','%nazev_zaznam%',1,this); return false;" />
+        <akce popisek="general-cancel-order" nazev="storno" rezim="admin" globalni="0" zobrazeno="1" javascript="odesliObjednavku('%id_zaznam%','%nazev_zaznam%',2,this); return false;" />
+        <!--<akce popisek="general-export" nazev="export" rezim="admin" globalni="1" zobrazeno="1"/>-->
+    </akce_seznam>
+    <role_seznam>
+        <role rezim="admin" role="administrator"/>
+        <role rezim="prezentace"/>
+    </role_seznam>
+    <skupina_seznam>
+        <skupina nazev="obecne_informace" seznam="0">
+            <popisek>general-general-information</popisek>
+            <polozka_seznam>
+                <polozka nazev="nazev_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-name</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="nazev_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="id_stav_objednavka" datovy_typ="ciselnik" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1">
+                    <popisek>general-status</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_stav_objednavka"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" preklad="1">
+                        <tabulka alias="STTOB" nazev="cis__stav_objednavka"/>
+                        <id_sloupec nazev="id_stav_objednavka"/>
+                        <nazev_sloupec nazev="nazev_stav_objednavka"/>
+                    </ciselnik>
+                </polozka>
+                
+                                
+				
+                <polozka nazev="vs_objednavka" datovy_typ="kratky_text" editovatelne="0" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="10">
+                    <popisek>general-vs</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="vs_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="jmeno_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-title</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="jmeno_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="prijmeni_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-surname</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="prijmeni_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_bez_dph_objednavka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-price-without-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_bez_dph_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_s_dph_objednavka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-price-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_s_dph_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="dph_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="dph_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_s_dph_objednavka_sleva" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-sale-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_s_dph_objednavka_sleva"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="uzivatelska_poznamka_objednavka" datovy_typ="dlouhy_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="1000">
+                    <popisek>general-anotation</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="uzivatelska_poznamka_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="poznamka_objednavka" datovy_typ="dlouhy_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="1000">
+                    <popisek>global-internal-note</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="poznamka_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="id_sortiment_slevovy_kod" datovy_typ="ciselnik" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0">
+                    <popisek>modul-sale</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_sortiment_slevovy_kod"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" preklad="0">
+                        <tabulka alias="TSSK" nazev="tab__sortiment_slevovy_kod"/>
+                        <id_sloupec nazev="id_sortiment_slevovy_kod"/>
+                        <nazev_sloupec nazev="nazev_sortiment_slevovy_kod"/>
+                    </ciselnik>
+                </polozka>
+                <polozka nazev="nazev_firma_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-company</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="nazev_firma_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="ic_firma_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-identification-number</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="ic_firma_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="dic_firma_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-vat-id</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="dic_firma_objednavka"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="dodavka" seznam="0">
+            <popisek>modul-pay-delivery</popisek>
+            <polozka_seznam>
+                <polozka nazev="id_sortiment_platba_dodavka" datovy_typ="ciselnik" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1">
+                    <popisek>modul-pay-delivery</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_sortiment_platba_dodavka"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" preklad="0">
+                        <tabulka alias="TSPD" nazev="tab__sortiment_platba_dodavka"/>
+                        <id_sloupec nazev="id_sortiment_platba_dodavka"/>
+                        <nazev_sloupec nazev="nazev_sortiment_platba_dodavka"/>
+                        <doplnkovy_sloupec nazev="cena_kc_bez_dph_sortiment_platba_dodavka"/>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="sazba_dph_sortiment_platba_dodavka" editovatelne="1" skryte="0" datovy_typ="cele_cislo">
+                    <popisek>modul-sazba-dph</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="sazba_dph_sortiment_platba_dodavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_kc_bez_dph_sortiment_platba_dodavka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-price-without-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_kc_bez_dph_sortiment_platba_dodavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_kc_s_dph_sortiment_platba_dodavka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-price-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_kc_s_dph_sortiment_platba_dodavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_kc_bez_dph_sortiment_platba_dodavka_sleva" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-sale-without-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_kc_bez_dph_sortiment_platba_dodavka_sleva"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_kc_s_dph_sortiment_platba_dodavka_sleva" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-sale-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_kc_s_dph_sortiment_platba_dodavka_sleva"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="kontaktni_informace" seznam="0">
+            <popisek>general-contact-information</popisek>
+            <polozka_seznam>
+                <polozka nazev="e_mail_objednavka" datovy_typ="e_mail" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1">
+                    <popisek>general-email</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="e_mail_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="telefon_objednavka" datovy_typ="telefon" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0">
+                    <popisek>general-phone</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="telefon_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="ulice_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1" maxdelka="50">
+                    <popisek>general-street</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="ulice_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cislo_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1" maxdelka="10">
+                    <popisek>general-number descriptive</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cislo_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="obec_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1" maxdelka="50">
+                    <popisek>general-city</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="obec_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cast_obce_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0" maxdelka="50">
+                    <popisek>general-part-of-city</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cast_obce_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="psc_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1" maxdelka="10" regex="[0-9]{5}">
+                    <popisek>general-zip</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="psc_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="dodaci_adresa" seznam="0">
+            <popisek>general-delivery-address</popisek>
+            <polozka_seznam>
+                <polozka nazev="ulice_dodaci_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0" maxdelka="50">
+                    <popisek>general-street</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="ulice_dodaci_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cislo_dodaci_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0" maxdelka="10">
+                    <popisek>general-number descriptive</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cislo_dodaci_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="obec_dodaci_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0" maxdelka="50">
+                    <popisek>general-city</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="obec_dodaci_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cast_obce_dodaci_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0" maxdelka="50">
+                    <popisek>general-part-of-city</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cast_obce_dodaci_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="psc_dodaci_adresa_objednavka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="0" maxdelka="10" regex="[0-9]{5}">
+                    <popisek>general-zip</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="psc_dodaci_adresa_objednavka"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="objednavka_polozka" seznam="1">
+            <popisek>general-order-items</popisek>
+            <databaze>
+                <tabulka alias="TOBPO" nazev="tab__objednavka_polozka" systeminfo="0"/>
+                <id_sloupec nazev="id_objednavka_polozka"/>
+            </databaze>
+            <polozka_seznam>
+                <polozka nazev="id_sortiment" datovy_typ="ciselnik" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="0" povinne="1">
+                    <popisek>general-range</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_sortiment"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="sortiment">
+                        <tabulka alias="SO" nazev="tab__sortiment"/>
+                        <id_sloupec nazev="id_sortiment"/>
+                        <nazev_sloupec nazev="nazev_sortiment"/>
+                    </ciselnik>
+                </polozka>
+                <polozka nazev="nazev_objednavka_polozka" datovy_typ="kratky_text" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-title</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="nazev_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="sazba_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>modul-sazba-dph</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="sazba_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_bez_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-price-without-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_bez_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_s_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-price-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_s_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="pocet_kusu_objednavka_polozka" datovy_typ="cele_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="1" maxdelka="50">
+                    <popisek>general-number-piece</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="pocet_kusu_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_celkem_bez_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-without-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_celkem_bez_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="cena_celkem_s_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="cena_celkem_s_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="celkem_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-vat-total</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="celkem_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="sleva_bez_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-sale-without-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="sleva_bez_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="sleva_s_dph_objednavka_polozka" datovy_typ="desetinne_cislo" editovatelne="1" skryte="0" filtrovatelne="1" fulltext="1" povinne="0" maxdelka="50">
+                    <popisek>general-total-price-sale-with-vat</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="sleva_s_dph_objednavka_polozka"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+        <skupina nazev="systemove_informace" seznam="0">
+            <popisek>general-system-information</popisek>
+            <polozka_seznam>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-user-insert</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="uzivatel">
+                        <tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+                        <id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+                        <nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+                    <popisek>general-insert-date</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_vlozeno"/>
+                    </databaze>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+                    <popisek>general-user-edit</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_uzivatel_zmena"/>
+                    </databaze>
+                    <ciselnik typ="jednoduchy" modul="uzivatel">
+                        <tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+                        <id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+                        <nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+                    </ciselnik>
+                </polozka>
+                <polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+                    <popisek>obecne-date-of-change</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="datum_zmena"/>
+                    </databaze>
+                </polozka>
+                <polozka nazev="je_vice_jak_3_dny_po_objednavce" datovy_typ="cele_cislo" editovatelne="0" skryte="0" filtrovatelne="0" fulltext="0" povinne="0">
+                    <popisek>general-payment-late</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="je_vice_jak_3_dny_po_objednavce" alias="je_vice_jak_3_dny_po_objednavce">(SELECT ((TOB3.id_stav_objednavka = 1)AND (DATEDIFF(NOW(),TOB3.datum_vlozeno)>3)) FROM tab__objednavka TOB3 WHERE TOB3.id_objednavka = TOB.id_objednavka)</nazev_sloupec>
+                    </databaze>
+                </polozka>
+                <polozka nazev="id_sortiment_platba_dodavka" datovy_typ="cele_cislo" editovatelne="0" skryte="0" filtrovatelne="0" fulltext="0" povinne="0">
+                    <popisek>general-id</popisek>
+                    <databaze>
+                        <nazev_sloupec nazev="id_sortiment_platba_dodavka" alias="id_sortiment_platba_dodavka"/>
+                    </databaze>
+                </polozka>
+            </polozka_seznam>
+        </skupina>
+    </skupina_seznam>
+</modul>

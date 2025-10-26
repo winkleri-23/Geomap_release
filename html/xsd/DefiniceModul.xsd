@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2007 rel. 3 sp1 (http://www.altova.com) by Adineo s.r.o. (Adineo s.r.o.) -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="zaznamu_na_stranku" type="xs:integer"/>
+	<xs:element name="tabulka">
+		<xs:complexType>
+			<xs:attribute name="systeminfo">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="nazev" type="xs:string" use="required"/>
+			<xs:attribute name="provazujici_sloupec" type="xs:string"/>
+			<xs:attribute name="alias" type="xs:string" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="sql" type="xs:string"/>
+	<xs:element name="skupina_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="skupina" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="skupina">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="popisek"/>
+				<xs:element ref="databaze" minOccurs="0"/>
+				<xs:element ref="role_seznam" minOccurs="0"/>
+				<xs:element ref="polozka_seznam"/>
+			</xs:sequence>
+			<xs:attribute name="seznam" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="nazev" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="razeni_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="razeni" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="razeni">
+		<xs:complexType>
+			<xs:attribute name="smer_razeni" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:enumeration value="ASC"/>
+						<xs:enumeration value="DESC"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="popisek" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="nazev" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="predfiltr_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="predfiltr" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="predfiltr">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="role" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="rezim" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="popisek" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="nazev" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="popisek" type="xs:string"/>
+	<xs:element name="polozka_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="polozka" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="polozka">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="popisek"/>
+				<xs:element ref="databaze"/>
+				<xs:element ref="role_seznam" minOccurs="0"/>
+				<xs:element ref="ciselnik" minOccurs="0"/>
+				<xs:element ref="velikost_obrazek_seznam" minOccurs="0"/>
+			</xs:sequence>
+			<xs:attribute name="skryte" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="regex">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="povinne" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="nazev" type="xs:string" use="required"/>
+			<xs:attribute name="autofill_uri" type="xs:string" use="optional"/>
+			<xs:attribute name="maxdelka" type="xs:int"/>
+			<xs:attribute name="fulltext" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="filtrovatelne" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="editovatelne" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="datovy_typ" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:enumeration value="hidden"/>
+						<xs:enumeration value="nazev_pro_uri"/>
+						<xs:enumeration value="ciselnik"/>
+						<xs:enumeration value="e_mail"/>
+						<xs:enumeration value="logicky_stav"/>
+						<xs:enumeration value="kratky_text"/>
+						<xs:enumeration value="heslo"/>
+						<xs:enumeration value="dlouhy_text"/>
+						<xs:enumeration value="html"/>
+						<xs:enumeration value="telefon"/>
+						<xs:enumeration value="datum"/>
+                                                <xs:enumeration value="datumcas"/>
+                                                <xs:enumeration value="cas"/>
+						<xs:enumeration value="cele_cislo"/>
+						<xs:enumeration value="desetinne_cislo"/>
+						<xs:enumeration value="soubor"/>
+						<xs:enumeration value="formular"/>
+						<xs:enumeration value="obrazek"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="velikost_obrazek">
+		<xs:complexType>
+			<xs:attribute name="sirka_zvetsena" type="xs:int"/>
+			<xs:attribute name="sirka_nahled" type="xs:int"/>
+			<xs:attribute name="vyska_zvetsena" type="xs:int"/>
+			<xs:attribute name="vyska_nahled" type="xs:int"/>
+			<xs:attribute name="nazev" type="xs:string" use="required"/>
+			<xs:attribute name="popisek" type="xs:string" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="velikost_obrazek_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="velikost_obrazek" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="obecne_informace">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="popisek"/>
+				<xs:element ref="napoveda" minOccurs="0"/>
+				<xs:element ref="zaznamu_na_stranku"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nazev_sloupec">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="nazev" type="xs:string" use="required"/>
+					<xs:attribute name="alias">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nazev_pro_uri_sloupec">
+		<xs:complexType>
+			<xs:attribute name="nazev" type="xs:string" use="required"/>
+			<xs:attribute name="alias">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="napoveda" type="xs:string"/>
+	<xs:element name="modul">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="databaze"/>
+				<xs:element ref="obecne_informace"/>
+				<xs:element ref="hlavicka_seznam" minOccurs="0"/>
+				<xs:element ref="nadrizena_informace_seznam" minOccurs="0"/>
+				<xs:element ref="navazujici_modul_seznam" minOccurs="0"/>
+				<xs:element ref="razeni_seznam"/>
+				<xs:element ref="predfiltr_seznam"/>
+				<xs:element ref="akce_seznam"/>
+				<xs:element ref="role_seznam" minOccurs="0"/>
+				<xs:element ref="skupina_seznam"/>
+			</xs:sequence>
+			<xs:attribute name="skupina_modulu" type="xs:string" use="required"/>
+			<xs:attribute name="ico" type="xs:string" use="optional"/>
+			<xs:attribute name="publikovatelne" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="nazev" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="jazykove_zavisle" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="editovatelne" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte">
+						<xs:enumeration value="1"/>
+						<xs:enumeration value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="id_sloupec">
+		<xs:complexType>
+			<xs:attribute name="nazev" type="xs:string" use="required"/>
+			<xs:attribute name="alias" use="optional">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="hlavicka_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="hlavicka" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="hlavicka">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="akce" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="navazujici_modul_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="navazujici_modul" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="navazujici_modul">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="modul_navazujici" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="root" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="akce" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="akce_navazujici" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="rezim" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="role" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+                                        <xs:attribute name="order_by" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+                                        <xs:attribute name="order_by_smer" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="doplnkovy_sloupec">
+		<xs:complexType>
+			<xs:attribute name="nazev" type="xs:string" use="required"/>
+			<xs:attribute name="alias">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="databaze">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="tabulka" minOccurs="0"/>
+				<xs:element ref="id_sloupec" minOccurs="0"/>
+				<xs:element ref="nazev_sloupec" minOccurs="0"/>
+				<xs:element ref="nazev_pro_uri_sloupec" minOccurs="0"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="ciselnik">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="tabulka"/>
+				<xs:element ref="id_sloupec"/>
+				<xs:element ref="nazev_sloupec"/>
+				<xs:element ref="doplnkovy_sloupec" minOccurs="0" maxOccurs="unbounded"/>
+				<xs:element ref="sql" minOccurs="0"/>
+			</xs:sequence>
+			<xs:attribute name="preklad" use="optional">
+				<xs:simpleType>
+					<xs:restriction base="xs:byte"/>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="modul" use="optional">
+				<xs:simpleType>
+					<xs:restriction base="xs:string"/>
+				</xs:simpleType>
+			</xs:attribute>
+			<xs:attribute name="typ" use="required">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:enumeration value="dohledavaci"/>
+						<xs:enumeration value="jednoduchy"/>
+						<xs:enumeration value="strom"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:attribute>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nadrizena_informace_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="nadrizena_informace" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nadrizena_informace">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="modul" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="akce_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="akce" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="akce">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="zobrazeno" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:byte"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="globalni" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:byte"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="nazev" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="popisek" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="rezim" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="role" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="javascript" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="zapis" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="1"/>
+								<xs:enumeration value="0"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="role_seznam">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="role" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="role">
+		<xs:complexType>
+			<xs:simpleContent>
+				<xs:extension base="xs:string">
+					<xs:attribute name="rezim" use="required">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+					<xs:attribute name="role" use="optional">
+						<xs:simpleType>
+							<xs:restriction base="xs:string"/>
+						</xs:simpleType>
+					</xs:attribute>
+				</xs:extension>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

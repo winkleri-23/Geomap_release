@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul jazykove_zavisle="1" publikovatelne="1" nazev="dokument" editovatelne="1" skupina_modulu="document" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="tab__dokument" alias="TDO"/>
+		<id_sloupec nazev="id_dokument"/>
+		<nazev_sloupec nazev="nazev_dokument"/>
+		<nazev_pro_uri_sloupec nazev="nazev_pro_uri_dokument"/>
+	</databaze>
+	<obecne_informace>
+		<popisek>modul-document-title</popisek> 
+		<napoveda>modul-document-help</napoveda>
+		<zaznamu_na_stranku>999</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/dokument/</hlavicka>
+	</hlavicka_seznam>
+	<razeni_seznam>
+		<razeni smer_razeni="DESC" popisek="general-insert-date" nazev="datum_vlozeno"/>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_dokument"/>
+		<razeni smer_razeni="ASC" popisek="general-id" nazev="id_dokument"/>
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny">TDO.je_aktivni = 1</predfiltr>
+		
+		<predfiltr popisek="general-language-czech" nazev="jazyk-cesky" rezim="admin">TDO.id_jazyk = 1 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-english" nazev="jazyk-anglicky" rezim="admin">TDO.id_jazyk = 2 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-german" nazev="jazyk-nemecky" rezim="admin">TDO.id_jazyk = 3 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-spanish" nazev="jazyk-spanelsky" rezim="admin">TDO.id_jazyk = 4 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-french" nazev="jazyk-francouzsky" rezim="admin">TDO.id_jazyk = 5 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-italy" nazev="jazyk-italsky" rezim="admin">TDO.id_jazyk = 6 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-russian" nazev="jazyk-rusky" rezim="admin">TDO.id_jazyk = 7 AND TDO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-slovak" nazev="jazyk-slovensky" rezim="admin">TDO.id_jazyk = 8 AND TDO.je_aktivni = 1</predfiltr>		
+		
+		
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-delete" nazev="smazat" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-insert" nazev="vlozit" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-new-post" nazev="editace" rezim="admin" globalni="1" zobrazeno="1"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+		<role rezim="admin" role="uzivatel"/>
+		<role rezim="prezentace"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_jazyk" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-language</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_jazyk"/>
+					</databaze>
+					<ciselnik typ="jednoduchy">
+						<tabulka nazev="cis__jazyk" alias="CJA"/>
+						<id_sloupec nazev="id_jazyk"/>
+						<nazev_sloupec nazev="nazev_jazyk"/>
+						<sql>
+							SELECT
+								id_jazyk,
+								nazev_jazyk,
+								je_aktivni,
+								je_systemovy
+							FROM cis__jazyk
+							WHERE
+								je_aktivni = 1
+								AND je_pro_prezentaci_jazyk = 1
+						</sql>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_dokument" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_dokument"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_soubor_dokument" editovatelne="1" skryte="0" datovy_typ="soubor">
+					<popisek>general-file</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_soubor_dokument" alias="dokument"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="anotace_dokument" editovatelne="1" skryte="0" datovy_typ="dlouhy_text">
+					<popisek>general-annotation</popisek>
+					<databaze>
+						<nazev_sloupec nazev="anotace_dokument"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="kod_dokument" editovatelne="0" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-code</popisek>
+					<databaze>
+						<nazev_sloupec nazev="kod_dokument" alias="kod_dokument">CONCAT('{dokument|',TDO.id_dokument,'}')</nazev_sloupec>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="klicove_slovo_seznam" seznam="1">
+			<popisek>general-keyword</popisek>
+			<databaze>
+				<tabulka nazev="vaz__dokument__klicove_slovo" alias="VSTKLSL"/>
+				<id_sloupec nazev="id_dokument_klicove_slovo"/>
+			</databaze>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_klicove_slovo" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-keyword</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_klicove_slovo"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="klicove_slovo">
+						<tabulka nazev="tab__klicove_slovo" alias="TAU"/>
+						<id_sloupec nazev="id_klicove_slovo"/>
+						<nazev_sloupec nazev="nazev_pro_ciselnik_klicove_slovo"/>
+						<doplnkovy_sloupec nazev="nazev_klicove_slovo"/>
+						<sql>
+							SELECT
+								TKLSL.id_klicove_slovo,
+								CONCAT(CJA.kod_jazyk,' / ', TKLSL.nazev_klicove_slovo) as nazev_pro_ciselnik_klicove_slovo,
+								TKLSL.nazev_klicove_slovo,
+								TKLSL.je_aktivni
+							FROM
+								tab__klicove_slovo TKLSL
+								LEFT OUTER JOIN cis__jazyk CJA ON CJA.id_jazyk = TKLSL.id_jazyk
+							WHERE
+								TKLSL.je_aktivni = 1
+							ORDER BY
+								CJA.kod_jazyk,
+								TKLSL.nazev_klicove_slovo ASC
+						</sql>
+					</ciselnik>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="systemove_informace" seznam="0">
+			<popisek>general-system-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-insert</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-insert-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_vlozeno"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-edit</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_zmena"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-date-of-change</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_zmena"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

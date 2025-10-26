@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul jazykove_zavisle="0" publikovatelne="0" nazev="tema_diskuze" editovatelne="1" skupina_modulu="discussion" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="tab__tema_diskuze" alias="TTEDI"/>
+		<id_sloupec nazev="id_tema_diskuze"/>
+		<nazev_sloupec nazev="nazev_tema_diskuze"/>
+	</databaze>
+	<obecne_informace>
+		<popisek>modul-discussion-thread-title</popisek> 
+		<napoveda>modul-discussion-thread-help</napoveda>
+		<zaznamu_na_stranku>999</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/tema_diskuze/</hlavicka>
+	</hlavicka_seznam>
+	<razeni_seznam>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_tema_diskuze"/>
+		<razeni smer_razeni="ASC" popisek="general-id" nazev="id_tema_diskuze"/>
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny">TTEDI.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-article" nazev="clanek">TTEDI.id_tema_diskuze IN (SELECT id_tema_diskuze FROM tab__clanek WHERE je_aktivni = 1) AND TTEDI.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-page" nazev="stranka">TTEDI.id_tema_diskuze IN (SELECT id_tema_diskuze FROM tab__stranka WHERE je_aktivni = 1) AND TTEDI.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-range" nazev="sortiment">TTEDI.id_tema_diskuze IN (SELECT id_tema_diskuze FROM tab__sortiment WHERE je_aktivni = 1) AND TTEDI.je_aktivni = 1</predfiltr>
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-show-discussion" nazev="zobrazit_diskuzi" globalni="0" rezim="admin" zobrazeno="1" javascript="zobrazTemaDiskuze(%id_zaznam%, '%nazev_zaznam%', this); return false;"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+		<role rezim="prezentace"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="1" filtrovatelne="1" povinne="1" nazev="nazev_tema_diskuze" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_tema_diskuze"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="popis_tema_diskuze" editovatelne="1" skryte="0" datovy_typ="dlouhy_text">
+					<popisek>general-description</popisek>
+					<databaze>
+						<nazev_sloupec nazev="popis_tema_diskuze"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_clanek" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-article</popisek>
+					<databaze>
+						<tabulka nazev="tab__tema_diskuze" alias="TTEDI" provazujici_sloupec="id_tema_diskuze"/>
+						<nazev_sloupec nazev="id_clanek"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="clanek">
+						<tabulka nazev="tab__clanek" alias="TCL"/>
+						<id_sloupec nazev="id_clanek"/>
+						<nazev_sloupec nazev="nazev_clanek"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_stranka" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-page</popisek>
+					<databaze>
+						<tabulka nazev="tab__tema_diskuze" alias="TTEDI" provazujici_sloupec="id_tema_diskuze"/>
+						<nazev_sloupec nazev="id_stranka"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="stranka">
+						<tabulka nazev="tab__stranka" alias="TST"/>
+						<id_sloupec nazev="id_stranka"/>
+						<nazev_sloupec nazev="nazev_stranka"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_sortiment" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-range</popisek>
+					<databaze>
+						<tabulka nazev="tab__tema_diskuze" alias="TTEDI" provazujici_sloupec="id_tema_diskuze"/>
+						<nazev_sloupec nazev="id_sortiment"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="sortiment">
+						<tabulka nazev="tab__sortiment" alias="TSO"/>
+						<id_sloupec nazev="id_sortiment"/>
+						<nazev_sloupec nazev="nazev_sortiment"/>
+					</ciselnik>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="systemove_informace" seznam="0">
+			<popisek>general-system-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-insert</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-insert-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_vlozeno"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-edit</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_zmena"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-date-of-change</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_zmena"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

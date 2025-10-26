@@ -1,0 +1,34 @@
+RewriteEngine on
+
+#RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} ^geomap.cz [NC]
+RewriteRule ^(.*)$ https://www.geomap.cz/$1 [R=301,L]
+
+
+RewriteCond %{REQUEST_URI} ^/kontakty.html$
+RewriteRule ^(.*)$ /kontakty/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^/kontakty.html/$
+RewriteRule ^(.*)$ /kontakty/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^/index.html$
+RewriteRule ^(.*)$ / [R=301,L]
+
+
+RewriteRule ^cs/(.*)$ /$1 [R=301,L]
+
+
+#RewriteCond %{HTTPS} off
+#RewriteCond %{REQUEST_URI} ^/admin/.*$
+#RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+RewriteRule ^google-sitemap.xml$ scripts/google-sitemap.php [L]
+
+RewriteRule ^(css|js|soubory|xstandard|upload|images|data)/(.*)$ $1/$2 [QSA,L]
+RewriteRule ^robots.txt$ robots.txt [QSA,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule !\.(js|ico|gif|jpg|png|css)$ /index.php
+
+

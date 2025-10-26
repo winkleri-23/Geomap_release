@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul  skupina_modulu="system" jazykove_zavisle="1" publikovatelne="0" nazev="konstanta" editovatelne="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="tab__konstanta" alias="TKO"/>
+		<id_sloupec nazev="id_konstanta"/>
+		<nazev_sloupec nazev="nazev_konstanta"/>
+	</databaze>
+	<obecne_informace>
+		<popisek>modul-constant-title</popisek> 
+		<napoveda>modul-constant-help</napoveda>
+		<zaznamu_na_stranku>999</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/konstanta/</hlavicka>
+	</hlavicka_seznam>
+	<razeni_seznam>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_konstanta"/>
+		<razeni smer_razeni="ASC" popisek="general-id" nazev="id_konstanta"/>
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny" rezim="prezentace">TKO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-all" nazev="vsechny" rezim="admin">TKO.je_aktivni = 1</predfiltr>
+		
+		<predfiltr popisek="general-language-czech" nazev="jazyk-cesky" rezim="admin">TKO.id_jazyk = 1 AND TKO.je_aktivni = 1</predfiltr>
+		<predfiltr popisek="general-language-english" nazev="jazyk-anglicky" rezim="admin">TKO.id_jazyk = 2 AND TKO.je_aktivni = 1</predfiltr>
+		
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+    <role rezim="admin" role="uzivatel"/>
+		<role rezim="prezentace"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_jazyk" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-language</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_jazyk"/>
+					</databaze>
+					<ciselnik typ="jednoduchy">
+						<tabulka nazev="cis__jazyk" alias="CJA"/>
+						<id_sloupec nazev="id_jazyk"/>
+						<nazev_sloupec nazev="nazev_jazyk"/>
+						<sql>
+							SELECT
+								id_jazyk,
+								nazev_jazyk,
+								je_aktivni,
+								je_systemovy
+							FROM cis__jazyk
+							WHERE
+								je_aktivni = 1
+								AND je_pro_prezentaci_jazyk = 1
+						</sql>
+					</ciselnik>
+				</polozka>
+		
+			
+								
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_konstanta" editovatelne="0" skryte="0" datovy_typ="kratky_text" maxdelka="255">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_konstanta"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="napoveda_konstanta" editovatelne="0" skryte="0" datovy_typ="dlouhy_text" maxdelka="255">
+					<popisek>general-help</popisek>
+					<databaze>
+						<nazev_sloupec nazev="napoveda_konstanta"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="hodnota_konstanta" editovatelne="1" skryte="0" datovy_typ="html">
+					<popisek>general-value</popisek>
+					<databaze>
+						<nazev_sloupec nazev="hodnota_konstanta"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="hodnota_text_konstanta" editovatelne="0" skryte="0" datovy_typ="dlouhy_text">
+					<popisek>general-value-text</popisek>
+					<databaze>
+						<nazev_sloupec nazev="hodnota_text_konstanta"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="systemove_informace" seznam="0">
+			<popisek>general-system-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-insert</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-insert-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_vlozeno"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-edit</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_zmena"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-date-of-change</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_zmena"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

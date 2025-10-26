@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul ico="fa-users" jazykove_zavisle="0" publikovatelne="0" nazev="uzivatel" editovatelne="1" skupina_modulu="system" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="sys_tab__uzivatel" alias="UZ"/>
+		<id_sloupec nazev="id_uzivatel"/>
+		<nazev_sloupec nazev="nazev_uzivatel"/>
+	</databaze>
+	<obecne_informace>
+                <popisek>modul-user-title</popisek> 
+		<napoveda>modul-user-help</napoveda>
+		<zaznamu_na_stranku>10</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/uzivatel/</hlavicka>
+		<hlavicka akce="export">Content-type: application/vnd.ms-excel; charset=utf8</hlavicka>
+		<hlavicka akce="export">Content-Disposition: attachment; filename="export-uzivatel.xls"</hlavicka>
+	</hlavicka_seznam>
+	<razeni_seznam>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_uzivatel"/>
+		<razeni smer_razeni="ASC" popisek="general-id" nazev="id_uzivatel"/>
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny" rezim="admin">UZ.je_aktivni = 1 AND UZ.id_typ_uzivatel NOT IN (3)</predfiltr>
+		<predfiltr popisek="general-user-of-administration" nazev="administrace" rezim="admin">UZ.je_aktivni = 1 AND UZ.id_typ_uzivatel = 1</predfiltr>
+		<predfiltr popisek="general-user-registred" nazev="registrovany" rezim="admin">UZ.je_aktivni = 1 AND UZ.id_typ_uzivatel = 2</predfiltr>
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="1" role="registrovany-uzivatel"/>
+		<akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-delete" nazev="smazat" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-insert" nazev="vlozit" rezim="admin" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-new-post" nazev="editace" rezim="admin" globalni="1" zobrazeno="1"/>
+		<akce popisek="general-export" nazev="export" rezim="admin" globalni="1" zobrazeno="1"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+		<role rezim="prezentace" role="registrovany-uzivatel"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_uzivatel" editovatelne="0" skryte="0" datovy_typ="cele_cislo" maxdelka="100">
+					<popisek>general-id</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="jmeno_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="jmeno_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="prijmeni_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+					<popisek>general-surname</popisek>
+					<databaze>
+						<nazev_sloupec nazev="prijmeni_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+					<popisek>general-nickname</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_typ_uzivatel" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-type</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_typ_uzivatel"/>
+					</databaze>
+					<ciselnik typ="jednoduchy">
+						<tabulka nazev="sys_cis__typ_uzivatel" alias="TYUZ"/>
+						<id_sloupec nazev="id_typ_uzivatel"/>
+						<nazev_sloupec nazev="nazev_typ_uzivatel"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="login_uzivatel" editovatelne="0" skryte="0" datovy_typ="kratky_text" maxdelka="100">
+					<popisek>general-user-name</popisek>
+					<databaze>
+						<nazev_sloupec nazev="login_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="1" nazev="heslo_uzivatel" editovatelne="1" skryte="0" datovy_typ="heslo" maxdelka="255">
+					<popisek>general-password</popisek>
+					<databaze>
+						<nazev_sloupec nazev="heslo_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="1" filtrovatelne="1" povinne="1" nazev="e_mail_uzivatel" editovatelne="1" skryte="0" datovy_typ="e_mail" maxdelka="520">
+					<popisek>general-email</popisek>
+					<databaze>
+						<nazev_sloupec nazev="e_mail_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="je_overeno_e_mail_uzivatel" editovatelne="1" skryte="0" datovy_typ="logicky_stav">
+					<popisek>general-email-verfied</popisek>
+					<databaze>
+						<nazev_sloupec nazev="je_overeno_e_mail_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="1" filtrovatelne="1" povinne="0" nazev="telefon_uzivatel" editovatelne="1" skryte="0" datovy_typ="telefon" maxdelka="520">
+					<popisek>general-phone</popisek>
+					<databaze>
+						<nazev_sloupec nazev="telefon_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="je_overeno_telefon_uzivatel" editovatelne="1" skryte="0" datovy_typ="logicky_stav">
+					<popisek>general-phone-verfied</popisek>
+					<databaze>
+						<nazev_sloupec nazev="je_overeno_telefon_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_narozeni_uzivatel" editovatelne="1" skryte="0" datovy_typ="datum">
+					<popisek>general-birth-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_narozeni_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="rodne_cislo_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text" maxdelka="11">
+					<popisek>general-id-number</popisek>
+					<databaze>
+						<nazev_sloupec nazev="rodne_cislo_uzivatel"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="adresa_uzivatel" seznam="0">
+			<popisek>general-address</popisek> 
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="ulice_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-street</popisek>
+					<databaze>
+						<nazev_sloupec nazev="ulice_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="cislo_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-number descriptive</popisek>
+					<databaze>
+						<nazev_sloupec nazev="cislo_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="obec_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-city</popisek>
+					<databaze>
+						<nazev_sloupec nazev="obec_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="cast_obce_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-part-of-city</popisek>
+					<databaze>
+						<nazev_sloupec nazev="cast_obce_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="psc_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-zip</popisek>
+					<databaze>
+						<nazev_sloupec nazev="psc_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_zeme_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-country</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_zeme_adresa_uzivatel"/>
+					</databaze>
+					<ciselnik typ="jednoduchy">
+						<tabulka nazev="cis__zeme" alias="CZE"/>
+						<id_sloupec nazev="id_zeme"/>
+						<nazev_sloupec nazev="nazev_zeme"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="souradnice_x_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="cele_cislo">
+					<popisek>general-coordinates-x</popisek>
+					<databaze>
+						<nazev_sloupec nazev="souradnice_x_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="souradnice_y_adresa_uzivatel" editovatelne="1" skryte="0" datovy_typ="cele_cislo">
+					<popisek>general-coordinates-y</popisek>
+					<databaze>
+						<nazev_sloupec nazev="souradnice_y_adresa_uzivatel"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="datum_prihlaseni" seznam="0">
+			<popisek>general-login-date</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_aktualni_prihlaseni_uzivatel" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-datum-aktualniho-prihlaseni</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_aktualni_prihlaseni_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_ukonceni_prihlaseni_uzivatel" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-end-of-actually-login-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_ukonceni_prihlaseni_uzivatel"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_posledni_prihlaseni_uzivatel" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-last-login-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_posledni_prihlaseni_uzivatel"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="role" seznam="1">
+			<popisek>general-enlistment-to-role</popisek>
+			<databaze>
+				<tabulka nazev="sys_vaz__uzivatel__role" alias="UZRO"/>
+				<id_sloupec nazev="id_uzivatel_role"/>
+			</databaze>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="id_role" editovatelne="1" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-role</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_role"/>
+					</databaze>
+					<ciselnik typ="jednoduchy">
+						<tabulka nazev="sys_tab__role" alias="RO"/>
+						<id_sloupec nazev="id_role"/>
+						<nazev_sloupec nazev="popisek_role"/>
+					</ciselnik>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="systemove_informace" seznam="0">
+			<popisek>general-system-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-insert</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-insert-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_vlozeno"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-edit</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_zmena"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-date-of-change</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_zmena"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modul ico="fa-comments-o" jazykove_zavisle="0" publikovatelne="0" nazev="prispevek_diskuze" editovatelne="1" skupina_modulu="discussion" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\DefiniceModul.xsd">
+	<databaze>
+		<tabulka nazev="tab__prispevek_diskuze" alias="TPRDI"/>
+		<id_sloupec nazev="id_prispevek_diskuze"/>
+		<nazev_sloupec nazev="nazev_prispevek_diskuze"/>
+	</databaze>
+	<obecne_informace>
+		<popisek>modul-discussion-post-title</popisek> 
+		<napoveda>modul-discussion-post-help</napoveda>
+		<zaznamu_na_stranku>999</zaznamu_na_stranku>
+	</obecne_informace>
+	<hlavicka_seznam>
+		<hlavicka akce="aktualizovat,vlozit,smazat">Location: /admin/prispevek_diskuze/</hlavicka>
+	</hlavicka_seznam>
+	<razeni_seznam>
+		<razeni smer_razeni="DESC" popisek="general-id" nazev="id_prispevek_diskuze"/>
+		<razeni smer_razeni="ASC" popisek="general-title" nazev="nazev_prispevek_diskuze"/>
+	</razeni_seznam>
+	<predfiltr_seznam>
+		<predfiltr popisek="general-all" nazev="vsechny">TPRDI.je_aktivni = 1</predfiltr>
+	</predfiltr_seznam>
+	<akce_seznam>
+		<akce popisek="general-list" nazev="seznam" rezim="admin" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-list" nazev="seznam" rezim="prezentace" globalni="1" zobrazeno="0"/>
+		<akce popisek="general-detail" nazev="detail" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="general-detail" nazev="detail" rezim="prezentace" globalni="0" zobrazeno="0"/>
+		<akce popisek="general-edit" nazev="editace" rezim="admin" globalni="0" zobrazeno="1"/>
+		<akce popisek="obecne-aktualizovat" nazev="aktualizovat" rezim="admin" globalni="0" zobrazeno="0"/>
+	</akce_seznam>
+	<role_seznam>
+		<role rezim="admin" role="administrator"/>
+		<role rezim="prezentace"/>
+	</role_seznam>
+	<skupina_seznam>
+		<skupina nazev="obecne_informace" seznam="0">
+			<popisek>general-general-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_tema_diskuze" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-discussion-thread</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_tema_diskuze"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="tema_diskuze">
+						<tabulka nazev="tab__tema_diskuze" alias="TTEDI"/>
+						<id_sloupec nazev="id_tema_diskuze"/>
+						<nazev_sloupec nazev="nazev_tema_diskuze"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="id_prispevek_diskuze_nadrizeny" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-discussion-post-parent</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_prispevek_diskuze_nadrizeny"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="prispevek_diskuze">
+						<tabulka nazev="tab__prispevek_diskuze" alias="TPRDI2"/>
+						<id_sloupec nazev="id_prispevek_diskuze" alias="id_prispevek_diskuze_nadrizeny"/>
+						<nazev_sloupec nazev="nazev_prispevek_diskuze" alias="nazev_prispevek_diskuze_nadrizeny"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="nazev_prispevek_diskuze" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>general-title</popisek>
+					<databaze>
+						<nazev_sloupec nazev="nazev_prispevek_diskuze"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="1" nazev="obsah_prispevek_diskuze" editovatelne="1" skryte="0" datovy_typ="dlouhy_text">
+					<popisek>general-content</popisek>
+					<databaze>
+						<nazev_sloupec nazev="obsah_prispevek_diskuze"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="1" povinne="0" nazev="je_zamitnuto_prispevek_diskuze" editovatelne="1" skryte="0" datovy_typ="logicky_stav">
+					<popisek>general-dismiss</popisek>
+					<databaze>
+						<nazev_sloupec nazev="je_zamitnuto_prispevek_diskuze"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="duvod_zamitnuti_prispevek_diskuze" editovatelne="1" skryte="0" datovy_typ="kratky_text">
+					<popisek>obecne-dismiss-reason</popisek>
+					<databaze>
+						<nazev_sloupec nazev="duvod_zamitnuti_prispevek_diskuze"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+		<skupina nazev="systemove_informace" seznam="0">
+			<popisek>general-system-information</popisek>
+			<polozka_seznam>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_vlozeno" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-insert</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_vlozeno"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZVL"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_vlozeno"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_vlozeno"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_vlozeno" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>general-insert-date</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_vlozeno"/>
+					</databaze>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="id_uzivatel_zmena" editovatelne="0" skryte="0" datovy_typ="ciselnik">
+					<popisek>general-user-edit</popisek>
+					<databaze>
+						<nazev_sloupec nazev="id_uzivatel_zmena"/>
+					</databaze>
+					<ciselnik typ="jednoduchy" modul="uzivatel">
+						<tabulka nazev="sys_tab__uzivatel" alias="UZZM"/>
+						<id_sloupec nazev="id_uzivatel" alias="id_uzivatel_zmena"/>
+						<nazev_sloupec nazev="nazev_uzivatel" alias="nazev_uzivatel_zmena"/>
+					</ciselnik>
+				</polozka>
+				<polozka fulltext="0" filtrovatelne="0" povinne="0" nazev="datum_zmena" editovatelne="0" skryte="0" datovy_typ="datum">
+					<popisek>obecne-date-of-change</popisek>
+					<databaze>
+						<nazev_sloupec nazev="datum_zmena"/>
+					</databaze>
+				</polozka>
+			</polozka_seznam>
+		</skupina>
+	</skupina_seznam>
+</modul>

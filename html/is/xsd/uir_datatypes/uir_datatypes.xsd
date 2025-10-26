@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema targetNamespace="http://dreamcatcher.terraklub.adineo.local/xsd/uir_datatypes" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:udt="http://dreamcatcher.terraklub.adineo.local/xsd/uvis_datatypes" xmlns="http://dreamcatcher.terraklub.adineo.local/xsd/uir_datatypes" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xsd:annotation>
+		<xsd:documentation xml:lang="cz">Návrh schématu XSD s definicemi datových typů UIR-ADR verze 1.0.2
+Copyright 2003 OKsystem s.r.o. Všechna práva vyhrazena.
+Tento soubor obsahuje definici vlastních datových typů, používaných pro ostatní schémata UIR-ADR.</xsd:documentation>
+	</xsd:annotation>
+	<!--UIR atributy nedefinované v uvis_datatypes-->
+	<xsd:simpleType name="zkratka_oblasti">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka oblasti</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_kraje">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka kraje</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_okresu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka okresu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_obvodu_orp">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka obvodu ORP</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_obvodu_pou">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka obvodu POÚ</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_obce">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka obce</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_prazskeho_obvodu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka pražského obvodu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_statistickeho_obvodu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka statistického obvodu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_spravniho_obvodu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka správního obvodu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_mestske_casti">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka městské části</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_casti_obce">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka části obce</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_ulice">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka ulice</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zkratka_posty">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Zkratka posty</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="16"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_nuts_oblasti">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód NUTS oblasti</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="4"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_nuts_kraje">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód NUTS kraje</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="5"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_nuts_okresu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód NUTS okresu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="6"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_nuts_obce">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód NUTS obce</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="12"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_nuts_statistickeho_obvodu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód NUTS statistického obvodu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="12"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_csu_obvodu_orp">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód ČSÚ obvodu ORP</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="4"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="kod_csu_obvodu_pou">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kód ČSÚ obvodu POÚ</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="5"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="cislo_spravniho_obvodu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Číslo správního obvodu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="2"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="typ_mestske_casti">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Typ městské části</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:maxInclusive value="3"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="idob">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">IDOB - identifikátor stavebního objektu z RSO ČSÚ a z číselníku ČOBJ-D</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="10"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="pcd">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">PČD adresy</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="10"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="x">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">x-souřadnice definičního bodu adresního místa v systému S-JTSK v metrech</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="8"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="y">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">y-souřadnice definičního bodu adresního místa v systému S-JTSK v metrech</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:totalDigits value="8"/>
+			<xsd:minInclusive value="1"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="objekt_cislo_domovni">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Číslo domovní objektu v obecném tvaru: č. popisné je pouze číslo, č. evidenční má prefix 'č.ev. '</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="10"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="adresa_cislo_orientacni">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Číslo orientační adresy v obecném tvaru: hodnota čísla orientačního + písmeno čísla orientačního.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="4"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="vznik_dne">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Datum vzniku</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:date"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="vznik_popis">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Informace o vzniku</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="254"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="zanik_dne">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Datum zániku</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:date"/>
+	</xsd:simpleType>
+	<xsd:simpleType name="zanik_popis">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Informace o zániku</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:maxLength value="254"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<!--Ostatní-->
+	<xsd:simpleType name="uir_dotaz_typ">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Typ dotazu na registr UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="Standard"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="vystup_format">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Výstupní formát dokumentu, vraceného z registru UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="XML"/>
+			<xsd:enumeration value="HTML"/>
+			<xsd:enumeration value="XHTML"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="pocet_zaznamu">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Maximální počet vracených záznamů</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:int">
+			<xsd:minInclusive value="0"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="stav">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Stav objektu v UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="existujici"/>
+			<xsd:enumeration value="zanikly"/>
+			<xsd:enumeration value="omyl"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="uzel">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Seznam povolených uzlů pro výpis seznamů v UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="nazev_oblasti"/>
+			<xsd:enumeration value="nazev_kraje"/>
+			<xsd:enumeration value="nazev_okresu"/>
+			<xsd:enumeration value="nazev_obvodu_orp"/>
+			<xsd:enumeration value="nazev_obvodu_pou"/>
+			<xsd:enumeration value="nazev_obce"/>
+			<xsd:enumeration value="nazev_prazskeho_obvodu"/>
+			<xsd:enumeration value="nazev_statistickeho_obvodu"/>
+			<xsd:enumeration value="nazev_spravniho_obvodu"/>
+			<xsd:enumeration value="nazev_mestske_casti"/>
+			<xsd:enumeration value="nazev_casti_obce"/>
+			<xsd:enumeration value="nazev_ulice"/>
+			<xsd:enumeration value="psc"/>
+			<xsd:enumeration value="nazev_posty"/>
+			<xsd:enumeration value="kod_oblasti"/>
+			<xsd:enumeration value="kod_kraje"/>
+			<xsd:enumeration value="kod_okresu"/>
+			<xsd:enumeration value="kod_obvodu_orp"/>
+			<xsd:enumeration value="kod_obvodu_pou"/>
+			<xsd:enumeration value="kod_obce"/>
+			<xsd:enumeration value="kod_prazskeho_obvodu"/>
+			<xsd:enumeration value="kod_statistickeho_obvodu"/>
+			<xsd:enumeration value="kod_spravniho_obvodu"/>
+			<xsd:enumeration value="kod_mestske_casti"/>
+			<xsd:enumeration value="kod_casti_obce"/>
+			<xsd:enumeration value="kod_ulice"/>
+			<xsd:enumeration value="kod_objektu"/>
+			<xsd:enumeration value="kod_adresy"/>
+			<xsd:enumeration value="cislo_domovni"/>
+			<xsd:enumeration value="typ_cislo_domovni"/>
+			<xsd:enumeration value="objekt_cislo_domovni"/>
+			<xsd:enumeration value="cislo_orientacni"/>
+			<xsd:enumeration value="pismeno_cislo_orientacni"/>
+			<xsd:enumeration value="adresa_cislo_orientacni"/>
+			<xsd:enumeration value="dorucovaci_adresa"/>
+			<xsd:enumeration value="stav"/>
+			<xsd:enumeration value="vznik_dne"/>
+			<xsd:enumeration value="vznik_info"/>
+			<xsd:enumeration value="zanik_dne"/>
+			<xsd:enumeration value="zanik_info"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="vypis_ciselnik">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Seznam uzlů pro výpis číselníku v UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="oblasti"/>
+			<xsd:enumeration value="kraje"/>
+			<xsd:enumeration value="okresy"/>
+			<xsd:enumeration value="obvody_orp"/>
+			<xsd:enumeration value="obvody_pou"/>
+			<xsd:enumeration value="obce"/>
+			<xsd:enumeration value="prazske_obvody"/>
+			<xsd:enumeration value="statisticke_obvody"/>
+			<xsd:enumeration value="spravni_obvody"/>
+			<xsd:enumeration value="mestske_casti"/>
+			<xsd:enumeration value="casti_obce"/>
+			<xsd:enumeration value="ulice"/>
+			<xsd:enumeration value="posty"/>
+			<xsd:enumeration value="objekty"/>
+			<xsd:enumeration value="adresy"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="trideni">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Způsoby třídění</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="lokalita"/>
+			<xsd:enumeration value="lokalita_okres"/>
+			<xsd:enumeration value="nazev"/>
+			<xsd:enumeration value="kod"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="hledani_v">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Kde se má hledat zadaný text (zatím název, kód).</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="nazev"/>
+			<xsd:enumeration value="kod"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="hledani_typ">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Číselník typů hledání textu</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="zacina_na"/>
+			<xsd:enumeration value="obsahuje"/>
+			<xsd:enumeration value="rovna_se"/>
+			<xsd:enumeration value="interval"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="cislo_typ">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Číselník typů čísel pro zadávání požadavku</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="domovni"/>
+			<xsd:enumeration value="popisne"/>
+			<xsd:enumeration value="evidencni"/>
+			<xsd:enumeration value="orientacni"/>
+			<xsd:enumeration value="nezname"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="cislo_obecne">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Typ obecného čísla - může obsahovat všechny typy</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:minLength value="1"/>
+			<xsd:maxLength value="4"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="error_kod_uir">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="cz">Chybový kód dotazů pro UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:byte">
+			<xsd:minInclusive value="1"/>
+			<xsd:maxInclusive value="6"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="error_uir">
+		<xsd:annotation>
+			<xsd:documentation>Definice elementu obecné chyby dotazu v UIR-ADR</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="kod" type="error_kod_uir"/>
+			<xsd:element name="text" type="xsd:string"/>
+		</xsd:sequence>
+	</xsd:complexType>
+</xsd:schema>
